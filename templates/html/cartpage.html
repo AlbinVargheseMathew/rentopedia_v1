@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rentopedia | My Cart</title>
+    <link rel="stylesheet" href="../../static/css/cart.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">Rentopedia</a>
+        <nav class="color">
+            <a href="#">Home</a>
+            <a href="#">Categories</a>
+            <a href="#">My Cart</a>
+            <a href="#">Profile</a>
+        </nav>
+    </header>
+
+    <div class="head">
+        <h1>Your cart</h1>
+        <p>Review your items before checkout</p>
+    </div>
+
+    <main class="items">
+        <section class="mycart">
+            <h2>Your Items</h2>
+
+            <div id="cart">
+
+                <div class="cart" data-price="500" data-deposit="1000">
+                    <div class="icon">💻</div>
+                    <div class="details">
+                        <h3>Laptop</h3>
+                        <p>Apple 2026 macbook</p>
+                        <p class="price">₹2000 / day</p>
+                        <label>
+                            Rental days:
+                            <input type="number" class="days" value="3" min="1" max="365">
+                        </label>
+                    </div>
+                    <div class="quantity">
+                        <button class="minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="plus">+</button>
+                    </div>
+                    <button class="remove">Remove</button>
+                </div>
+
+              <div class="cart"
+                     data-price="200" data-deposit="500">
+                    <div class="icon">🎧</div>
+                    <div class="details">
+                        <h3>Headphone</h3>
+                        <p class="price">₹200 / day</p>
+                        <label>
+                            Rental days:
+                            <input type="number" class="days"
+                                   value="2" min="1" max="365">
+                        </label>
+                  </div>
+                    <div class="quantity">
+                        <button class="minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="plus">+</button>
+                    </div>
+                    <button class="remove">Remove</button>
+                </div>
+
+                <div class="cart" data-price="800" data-deposit="2000">
+                    <div class="icon">📷</div>
+                    <div class="details">
+                        <h3>Camera</h3>
+                        <p class="price">₹1000 / Weekly</p>
+                        <label>
+                            Rental days:
+                            <input type="number" class="days" value="2" min="1" max="365">
+                        </label>
+                    </div>
+                    <div class="quantity">
+                        <button class="minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="plus">+</button>
+                    </div>
+                    <button class="remove">Remove</button>
+                </div>
+
+            </div>
+
+            <p id="empty-message" hidden>
+                Your cart is empty. Add some items to rent!
+            </p>
+
+            <a href="#" class="continue">← Continue Shopping</a>
+        </section>
+
+        <aside class="summary">
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Rental Subtotal</span>
+                <strong id="subtotal">₹0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Security Deposit</span>
+                <strong id="deposit">₹500</strong>
+            </div>
+
+            <hr>
+
+            <div class="summary-row total">
+                <span>Total Amount</span>
+                <strong id="total">₹3000</strong>
+            </div>
+
+            <p class="note">
+                Security deposit is refundable after the
+                item is returned, subject to the rental terms.
+            </p>
+
+            <button id="checkout" class="checkout">
+                Proceed to Checkout →
+            </button>
+
+            <p class="checkout-message" role="status"></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2026 Rentopedia | Rent Smart, Live Better</p>
+    </footer>
+
+    <script src="../../static/js/cart.js"></script>
+</body>
+
+</html>
