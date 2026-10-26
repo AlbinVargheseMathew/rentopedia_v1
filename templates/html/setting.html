@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rentopedia - Settings</title>
+    <link rel="stylesheet" href="../static/css/setting.css">
+    <script src="../static/js/setting.js" defer></script>
+</head>
+<body>
+    <div class="settings-layout">
+
+        <aside class="sidebar">
+            <h2 class="brand"> Rentopedia</h2>
+
+            <nav>
+                <a href="#">⌂ Dashboard</a>
+                <a href="#">▤ My Listings</a>
+                <a href="#">♡ Favorites</a>
+                <a href="#">☏ Messages</a>
+                <a href="#">♙ Profile</a>
+                <a href="#" class="selected">⚙ Settings</a>
+            </nav>
+
+            <div class="sidebar-card">
+                <h3>🏡 Find Your Perfect Home</h3>
+                <p>Rent with confidence, live with happiness.</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <input type="search" placeholder="⌕  Search for homes, locations...">
+                <div class="user"> 👤 User profile</div>
+            </header>
+
+            <section class="page-heading">
+                <h1>Settings</h1>
+                <p>Manage your account settings and preferences.</p>
+            </section>
+
+            <div class="settings-grid">
+                <section class="card personal-card">
+                    <h2>👤 Personal Information</h2>
+                    <p class="subtitle">Update your personal details here.</p>
+
+                    <form id="settingsForm">
+                        <label for="fullName">Full Name</label>
+                        <input id="fullName" type="text" placeholder="Enter your full name" required>
+
+                        <label for="email">Email Address</label>
+                        <input id="email" type="email" placeholder="Enter your email" required>
+
+                        <div class="two-columns">
+                            <div>
+                                <label for="phone">Phone Number</label>
+                                <input id="phone" type="tel" placeholder="Enter phone number">
+                            </div>
+                            <div>
+                                <label for="dob">Date of Birth</label>
+                                <input id="dob" type="date">
+                            </div>
+                        </div>
+
+                        <label>Gender</label>
+                        <div class="gender-options">
+                            <label><input type="radio" name="gender" value="Male"> Male</label>
+                            <label><input type="radio" name="gender" value="Female"> Female</label>
+                            <label><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+                        </div>
+
+                        <label for="address">Address</label>
+                        <input id="address" type="text" placeholder="Enter your address">
+
+                        <div class="two-columns">
+                            <div>
+                                <label for="country">Country</label>
+                                <select id="country">
+                                    <option value="India">India</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="postal">Postal Code</label>
+                                <input id="postal" type="text" placeholder="Postal code">
+                            </div>
+                        </div>
+
+                        <button class="save-button" type="submit">▣ Save Changes</button>
+                        <p id="saveMessage" role="status"></p>
+                    </form>
+                </section>
+
+                <div class="right-column">
+                    <section class="card profile-card">
+                        <h2> Profile Picture</h2>
+                        <p class="subtitle">Upload a new profile picture.</p>
+
+                        <div class="profile-upload">
+                            <img id="profilePreview"
+                                 src="https://placehold.co/150x150/e2efff/2673e8?text=Profile"
+                                 alt="Profile preview">
+
+                            <div>
+                                <input id="profileInput" type="file"
+                                       accept="image/jpeg,image/png,image/gif"
+                                       hidden>
+                                <button type="button" id="chooseImage">☁ Choose Image</button>
+                                <button type="button" id="removeImage" class="remove-button">♲ Remove</button>
+                                
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="card account-card">
+                        <h2> Account Settings</h2>
+                        <p class="subtitle">Manage your account preferences.</p>
+
+                        <details>
+                            <summary>🔒 Change Password</summary>
+                            <form id="passwordForm">
+                                <label for="newPassword">New Password</label>
+                                <input id="newPassword" type="password" minlength="8" required>
+                                <label for="confirmPassword">Confirm Password</label>
+                                <input id="confirmPassword" type="password" minlength="8" required>
+                                <button class="save-button" type="submit">Update Password</button>
+                                <p id="passwordMessage" role="status"></p>
+                            </form>
+                        </details>
+
+                        <details>
+                            <summary> Notification Preferences</summary>
+                            <label><input type="checkbox" checked> Email notifications</label>
+                            <label><input type="checkbox" checked> Listing updates</label>
+                        </details>
+
+                        <details>
+                            <summary> Privacy Settings</summary>
+                            <label><input type="checkbox"> Show my profile publicly</label>
+                        </details>
+
+                        <details>
+                            <summary> Delete Account</summary>
+                            <p>Account deletion is not connected to a backend yet.</p>
+                            <button type="button" id="deleteAccount" class="remove-button">
+                                Delete Account
+                            </button>
+                        </details>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
