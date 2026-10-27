@@ -3,85 +3,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>landing page</title>
-    <link rel="stylesheet" href="landing_page.css">
+    <title>Rentopedia</title>
+    <link rel="stylesheet" href="../../static/css/landing_page.css">
 </head>
 <body>
-
-    <!-- HEADER -->
-
-    <div class="header">
-        <h1>Rentopedia</h1>
-        <input class="searchbutton" type="text" placeholder="search for items">
-        <div>
-            <button class="Loginbutton">Login</button>
-            <button class="Signbutton">Sign Up</button>
-            <button class="menu">☰</button>
-        </div>
-    </div>
-
-    <div class="bgimage">
-        <h1>Find What You Need,<br>Rent What You Need</h1>
-        <h2>Explore a wide range of rental items, from electronics <br> to vehicles, furniture and more. Affordable. Flexible. Easy</h2>
-    </div>
+<!-- HEADER -->
 
 
-    <!-- categorys heading-->
-
+<div class="header">
+    <h1>Rentopedia</h1>
+    
+    <form class="search-form" id="searchForm">
+        <input
+            type="search"
+            
+            placeholder="Search for items..."
+        
+        >
+        <button type="submit">Search</button>
+    </form>
     <div>
-        <h1>Browse by category</h1>
-        <h3>choose from our popular rental category </h3>
+        <button class="Loginbutton">Login</button>
+        <button class="Signbutton">Sign Up</button>
+        <button class="menu">☰</button>
+    </div>
+</div>
+
+<div class="bgimage">
+    <h1>Find What You Need,<br>Rent What You Need</h1>
+    <h2>Explore a wide range of rental items, from electronics <br> to vehicles, furniture and more. Affordable.
+        Flexible. Easy</h2>
+</div>
+
+
+
+
+<!-- category -->
+
+<div>
+    <h1>Browse by category</h1>
+    <h3>choose from our popular rental category </h3>
+</div>
+
+
+<div class="card-container">
+    <div class="card">
+        <h2 class="head1">Electronics</h2>
+        <p class="sub">
+            Laptop,camera,etc.
+        </p>
+        <img class="img1" src="../../static/images/Isolated Black Camera with Reflective Lens.png" width="105px">
+         <button class="detailsbtn"><a href="category_page.html">View Details</a></button>
+
+
     </div>
 
+    <div class="card">
+        <h2 class="head1">Vehicles</h2>
+        <p class="sub">
+            car,bikes,scooters,etc.
+        </p>
+        <img class="img2" src="../../static/images/Metallic Blue Sport Sedan Cutout.png" width="120px">
+         <button class="detailsbtn"><a href="category_page.html">View Details</a></button>
+    </div>
 
-    <!-- category -->
+    <div class="card">
+        <h2 class="head1">Furniture</h2>
+        <p class="sub">
+            Sofas,table,chairs,etc.
+        </p>
+        <img class="img2" src="../../static/images/Minimalist Sage Green Mid-Century Sofa.png" width="120px">
+        <button class="detailsbtn"><a href="category_page.html">View Details</a></button>
+    </div>
+
+    <div class="card">
+        <h2 class="head1">Properties</h2>
+        <p class="sub">
+            Apartments,houses,etc.
+        </p>
+        <img class="img2" src="../../static/images/Modern Luxury Home with Lush Landscaping.png" width="120px">
+        <button class="detailsbtn"><a href="category_page.html">View Details</a></button>
+    </div>
+
+    <div class="card">
+        <h2 class="head1">Tools</h2>
+        <p class="sub">
+            Drills,machines,etc.
+        </p>
+        <img class="img2" src="../../static/images/Yellow-and-Black Tool Collection.png" width="120px">
+        <button class="detailsbtn"><a href="category_page.html">View Details</a></button>
+    </div>
+
+</div>
 
 
+<!-- more fratures     -->
 
-       <div class="card-container">
-                <div class="card">
-                    <h2 class="head1">Electronics</h2>
-                    <p class="sub">
-                        Laptop,camera,etc.
-                    </p>
-                    <img src="">
+
+<div>
+    <h1>Featured Rentals</h1>
+    <h3>popular items you can rent rigth now</h3>
+</div>
+
+<div class="rentals">
+    <div class="card">
+        <img class="img1" src="../../static/images/Isolated Black Camera with Reflective Lens.png" width="100px">
+        <h2 class="head1">camera</h2>
+        <p class="sub">
+            500/day
+        </p>
+        <button class="detailsbtn"><a href="category_page.html">View Details</a></button>
+
+    </div>
+
+    <div class="card">
+        <img src="../../static/images/Black and Blue Shimano Mountain Bike.png" width="113px">
+        <h2 class="head1">cycle</h2>
+        <p class="sub">
+            300/day
+        </p>
+        <button class="detailsbtn">View Details</button>
+
+    </div>
+
+    <div class="card">
+        <img class="img2" src="../../static/images/Minimalist Sage Green Mid-Century Sofa.png" width="130px">
+        <h2 class="head1">Sofa</h2>
+        <p class="sub">
+            250/day
+        </p>
+        <button class="detailsbtn">View Details</button>
+    
+    </div>
+
+    <div class="card">
+        <img class="img2" src="../../static/images/Modern Luxury Home with Lush Landscaping.png" width="135px">
+        <h2 class="head1">Apartments</h2>
+        <p class="sub">
+            1200/day
+        </p>
+        <button class="detailsbtn">View Details</button>
+
+    </div>
+</div>
+
+
+<!-- more details -->
+
+<main class="container">
+
+    <section class="information">
+
+        <div class="how">
+            <h2>How It Works</h2>
+            <p class="subtitle">Renting is simple and easy</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="number">1</div>
+                    <h3>Browse Categories</h3>
+                    <p>Explore our wide range<br>of rental options.</p>
                 </div>
 
-                <div class="card">
-                    <h2 class="head1">Vehicles</h2>
-                    <p class="sub">
-                        car,bikes,scooters,etc.
-                    </p>
+                <div class="step">
+                    <div class="number">2</div>
+                    <h3>Select an Item</h3>
+                    <p>Choose the item that<br>fits your needs.</p>
                 </div>
 
-                <div class="card">
-                    <h2 class="head1">Furniture</h2>
-                    <p class="sub">
-                        Sofas,table,chairs,etc.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h2 class="head1">Properties</h2>
-                    <p class="sub">
-                        Apartments,houses,etc.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h2 class="head1">Tools</h2>
-                    <p class="sub">
-                        Drills,machines,etc.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h2 class="head1">Fashion</h2>
-                    <p class="sub">
-                        Clothes,accessories,etc.
-                    </p>
+                <div class="step">
+                    <div class="number">3</div>
+                    <h3>View Details & Proceed</h3>
+                    <p>Check the details and<br>start renting.</p>
                 </div>
             </div>
+        </div>
+
+        <div class="why">
+            <h2>Why Choose Us?</h2>
+            <p class="subtitle">
+                We make renting simple, safe and affordable.
+            </p>
+
+            <div class="features">
+                <div class="feature">
+                    <h3>Easy Browsing</h3>
+                    <p>Find what you need<br>in seconds.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Multiple Options</h3>
+                    <p>Wide range of categories<br>and items.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden charges.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Simple Interface</h3>
+                    <p>Clean and user-friendly<br>design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+    <footer class="footer">
+
+        <div class="brand">
+            <div class="brand-title">
+                <h1>Rentopedia</h1>
+            </div>
+            <p>Rent Smarter. Live Better.</p>
+        </div>
+
+        <nav class="links">
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#faq">Help & FAQ</a>
+            <a href="#terms">Terms & Conditions</a>
+            <a href="#privacy">Privacy Policy</a>
+        </nav>
+
+
+        <p class="copyright">
+            © 2026 Rentopedia. All rights reserved.
+        </p>
+
+    </footer>
+
+
+
 
 
 

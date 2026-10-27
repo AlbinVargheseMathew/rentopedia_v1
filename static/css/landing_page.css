@@ -1,0 +1,336 @@
+*{
+    margin: 10px;
+    font-family: sans-serif;
+}
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    flex: 1;
+    max-width: 400px;
+    padding: 3px;
+
+    background: #FFFFFF;
+    border: 1px solid #000000;
+    border-radius: 30px;
+}
+
+.search-form input {
+    min-width: 0;
+    flex: 1;
+    padding: 8px 12px;
+
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.search-form button{
+    padding: 10px 18px;
+    color: #FFFFFF;
+    background: #1670E8;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+.header h1 {
+    font-size: 50px;
+    color: #1670e8 ;
+}
+
+
+.Loginbutton{
+    font-style: bold;
+    background-color:rgb(254, 254, 254);
+    color:rgb(0, 0, 0);
+    padding: 6px 20px;
+    font-size: 16px;
+    border:4px;
+    border-radius: 50px;
+}
+
+
+.Signbutton{
+    font-style: bold;
+    background-color:#1670e8;
+    color:white;
+    padding: 6px 20px;
+    font-size: 16px;
+    border:4px;
+    border-radius: 50px;
+
+}
+
+.Signbutton:hover {
+    background: #014eb3;
+}    
+
+
+.menu{
+    background-color:rgb(254, 254, 254);
+    color:rgb(0, 0, 0);
+    font-size: 25px;
+    border:4px;
+    border-radius: 50px;
+
+}
+
+.bgimage{
+
+    width: 100%;
+    height: 650px;
+    min-height: 320px; 
+    line-height: 50px;
+    font-family: sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-image:linear-gradient(to right, rgba(0, 0, 0, 0),#2a8389cf),url("../images/Minimalist\ Scandinavian\ Living\ Room.png")
+}
+
+.bgimage h1{
+    color: white;
+    display: flex;
+    justify-content: end;
+    padding-top: 100px;
+    font-size: 50px;
+    padding-right: 120px;
+    
+}
+
+.bgimage h2{
+    color: white;
+    display: flex;
+    justify-content: end;
+    line-height: 30px;
+    font-size: larger;
+    padding-right: 88px;
+  
+}
+
+
+
+.card-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  
+}
+
+
+.card{
+  text-align: center;
+  height: 230px;
+  background:#d0e2e2f2;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  box-shadow: 0 1px 3px #000;
+ 
+}
+
+.detailsbtn a{
+  text-decoration: none;
+}
+
+
+
+
+.rentals{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  
+}
+
+.detailsbtn{
+    font-style: bold;
+    background-color:#fff;
+    color:#000;
+    padding: 6px 20px;
+    font-size: 16px;
+    border:4px;
+    border-radius: 50px;
+
+}
+
+.card button:hover{
+    background-color:#1670e8;
+    color: #fff;
+}
+
+
+
+
+
+.container {
+  max-width: 1440px;
+  margin: auto;
+  background: #fff;
+  overflow: hidden;
+  border-radius: 0 0 18px 18px;
+}
+
+/* Information section */
+
+.information {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  padding: 35px;
+  background: #f8fafc;
+}
+
+.how {
+  padding-right: 35px;
+  border-right: 1px solid #dce4ec;
+}
+
+.why {
+  padding-left: 35px;
+}
+
+h2 {
+  font-size: 23px;
+  margin-bottom: 8px;
+  color: #17283a;
+}
+
+.subtitle {
+  color: #65768a;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+/* How it works */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.step {
+  padding-right: 18px;
+  min-width: 0;
+}
+
+
+
+.number {
+  width: 48px;
+  height: 48px;
+  background: #1671d9;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 22px;
+}
+
+.step h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.step p {
+  color: #65768a;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Why choose us */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.feature {
+  text-align: center;
+  padding: 0 12px;
+  min-width: 0;
+}
+
+
+.feature h3 {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: #65768a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Footer */
+
+.footer {
+  background:#17283a;
+  color: #fff;
+  padding: 36px 5.4% 55px;
+  display: grid;
+  position: relative;
+  min-height: 150px;
+  border-radius: 0 0 18px 18px;
+}
+
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+.brand p {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 28px;
+  padding-top: 10px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 17px;
+}
+
+.links a:hover {
+  color: #36b5ff;
+}
+
+.copyright {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
+}
+
+
+
+
+
+
