@@ -5,323 +5,418 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f1f3f6;
-  color: #212121;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fb;
+  color: #222222;
+  line-height: 1.6;
 }
 
-.navbar {
-  background: #ffffff;
-  padding: 16px 7%;
+/* HEADER */
+.header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+  padding: 20px;
 }
 
-.logo {
-  font-size: 25px;
-  color: #1670E8;
-}
-
-nav {
+.search-form {
   display: flex;
-  gap: 28px;
-}
-
-nav a {
-  text-decoration: none;
-  color: #555555;
-  font-size: 15px;
-  padding: 8px 0;
-}
-
-nav a.active {
-  color: #1670E8;
-  font-weight: bold;
-  border-bottom: 2px solid #243b80;
-}
-
-main {
-  width: 88%;
-  max-width: 1150px;
-  margin: 35px auto;
+  align-items: center;
+  gap: 8px;
   flex: 1;
+  max-width: 400px;
+  padding: 3px;
+  background: #FFFFFF;
+  border: 1px solid #000000;
+  border-radius: 30px;
 }
 
-.page-heading {
-  margin-bottom: 25px;
+.search-form input {
+  min-width: 0;
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  outline: none;
+  background: transparent;
 }
 
-.page-heading h1 {
-  font-size: 27px;
-  margin-bottom: 10px;
-}
-
-.page-heading p {
-  color: #757575;
-  font-size: 14px;
-}
-
-.wishlist-container {
-  background: #ffffff;
-  border-radius: 5px;
-  overflow: hidden;
-}
-
-.wishlist-title {
-  padding: 20px 24px;
-  border-bottom: 1px solid #eeeeee;
-}
-
-.wishlist-title h2 {
-  font-size: 18px;
+.search-form button {
+  padding: 10px 18px;
+  color: #FFFFFF;
+  background: #1670E8;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
   font-weight: 600;
 }
 
-.products {
-  display: flex;
-  flex-direction: column;
+.header h1 {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 50px;
+  color: #1670e8;
 }
 
-.card {
+.head_btn {
+  display: flex;
+  gap: 15px;
+}
+
+.cart {
+  background-color: rgb(254, 254, 254);
+  font-size: 30px;
+  border: 4px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.menu {
+  background-color: rgb(254, 254, 254);
+  font-size: 30px;
+  border: 4px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.wishlist {
+  background-color: rgb(254, 254, 254);
+  font-size: 30px;
+  border: 4px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+/* Main Wishlist Area */
+#wishlist {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+/* Page Heading */
+.page-heading {
+  margin-bottom: 30px;
+}
+
+.page-heading h1 {
+  font-size: 32px;
+  margin-bottom: 6px;
+  color: #1f2937;
+}
+
+.page-heading p {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+/* Wishlist Container */
+.wishlist-container {
+  background-color: #ffffff;
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.wishlist-title {
+  margin-bottom: 24px;
+}
+
+.wishlist-title h2 {
+  font-size: 22px;
+  color: #1f2937;
+}
+
+/* Product Card Grid */
+.products {
   display: grid;
-  grid-template-columns: 165px minmax(0, 1fr) 150px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
-  align-items: center;
-  padding: 22px 24px;
-  border-bottom: 1px solid #eeeeee;
-  transition: background 0.2s;
+}
+
+/* Individual Product Card */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover {
-  background: #fcfcfc;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.09);
 }
 
+/* Product Image */
 .photo {
-  width: 165px;
-  height: 145px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #ffffff;
+  width: 100%;
+  height: 210px;
   overflow: hidden;
+  background-color: #f3f4f6;
 }
 
 .photo img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   display: block;
-  transition: transform 0.2s;
+  transition: transform 0.3s ease;
 }
 
 .card:hover .photo img {
   transform: scale(1.04);
 }
 
+/* Product Details */
+.details {
+  padding: 18px;
+  flex: 1;
+}
+
 .details h3 {
-  font-size: 17px;
-  font-weight: 500;
-  margin-bottom: 12px;
+  font-size: 19px;
+  margin-bottom: 8px;
+  color: #1f2937;
 }
 
 .location {
-  color: #757575;
-  font-size: 13px;
-  margin-bottom: 14px;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 12px;
 }
 
 .price {
-  color: #212121;
-  font-size: 21px;
+  font-size: 22px;
   font-weight: bold;
-  margin-bottom: 10px;
+  color: #2563eb;
+  margin-bottom: 8px;
 }
 
 .price small {
   font-size: 13px;
-  color: #777777;
+
   font-weight: normal;
+  color: #6b7280;
 }
 
 .available {
-  color: #16834a;
+  display: inline-block;
   font-size: 12px;
+  color: #15803d;
+  background-color: #dcfce7;
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin-top: 4px;
 }
 
+/* Product Buttons */
 .actions {
   display: flex;
-  flex-direction: column;
+
   gap: 10px;
+  padding: 0 18px 18px;
 }
 
 .actions button {
-  width: 100%;
-  padding: 11px 12px;
-  border-radius: 4px;
-  font-size: 13px;
+  flex: 1;
+  padding: 11px 8px;
+  border-radius: 8px;
+  font-size: 14px;
   font-weight: bold;
   cursor: pointer;
-  transition: background 0.2s;
+  transition: background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
 }
 
+/* Remove Button */
 .remove-btn {
-  background: #ffffff;
-  border: 1px solid #dddddd;
-  color: #555555;
+  background-color: #ffffff;
+  color: #dc2626;
+  border: 1px solid #dc2626;
 }
 
 .remove-btn:hover {
-  background: #f5f5f5;
-  color: #d32f2f;
+  background-color: #dc2626;
+  color: #ffffff;
 }
 
+/* Rent Now Button */
 .rent-btn {
-  background: #1670E8;
+  background-color: #2563eb;
   color: #ffffff;
-  border: 1px solid #243b80;
+  border: 1px solid #2563eb;
 }
 
 .rent-btn:hover {
-  background: #192b61;
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
 }
 
-
+/* Empty Wishlist Message */
 .empty {
   text-align: center;
-  padding: 65px 20px;
+  padding: 50px 20px;
 }
 
 .empty h2 {
-  font-size: 21px;
-  margin-bottom: 12px;
+  font-size: 24px;
+  color: #1f2937;
+  margin-bottom: 10px;
 }
 
 .empty p {
-  color: #757575;
-  font-size: 14px;
-  margin-bottom: 22px;
+  color: #6b7280;
+  margin-bottom: 20px;
 }
 
 .empty a {
   display: inline-block;
-  padding: 11px 20px;
-  color: white;
-  background: #243b80;
-  border-radius: 4px;
+
   text-decoration: none;
-  font-size: 14px;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 11px 22px;
+  border-radius: 8px;
 }
 
-footer {
-  background: #ffffff;
+.empty a:hover {
+  background-color: #1d4ed8;
+}
+
+/* FOOTER */
+.footer {
+  gap: 20px;
+  background: #17283a;
+  color: #fff;
+  padding: 36px 5.4% 55px;
+  display: grid;
+  position: relative;
+  min-height: 150px;
+  box-sizing: border-box;
+}
+
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Why choose us */
+
+.why h2 {
+  padding-bottom: 30px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.feature {
   text-align: center;
-  padding: 20px;
-  color: #777777;
+}
+
+.feature h3 {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: #65768a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.brand p {
+  margin-top: 12px;
   font-size: 13px;
-  margin-top: auto;
+  color: #fff;
 }
 
-
-@media (max-width: 800px) {
-  main {
-    width: 94%;
-    margin: 25px auto;
-  }
-
-  .card {
-    grid-template-columns: 125px minmax(0, 1fr) 115px;
-    gap: 16px;
-    padding: 18px;
-  }
-
-  .photo {
-    width: 125px;
-    height: 125px;
-  }
-
-  .details h3 {
-    font-size: 15px;
-  }
-
-  .price {
-    font-size: 18px;
-  }
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 28px;
+  padding-top: 10px;
 }
 
-@media (max-width: 550px) {
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 17px;
+}
+
+.links a:hover {
+  color: #36b5ff;
+}
+
+.copyright {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
+}
+
+/* Tablet Layout */
+@media (max-width: 900px) {
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .navbar {
-    padding: 16px 5%;
-    flex-direction: column;
-    gap: 16px;
+    padding: 18px 4%;
   }
 
   nav {
-    width: 100%;
+    gap: 18px;
+  }
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  nav {
     justify-content: center;
-    gap: 22px;
+    flex-wrap: wrap;
+    gap: 16px;
   }
 
-  nav a {
-    font-size: 13px;
-  }
-
-  main {
-    width: 94%;
-    margin: 22px auto;
+  #wishlist {
+    padding: 28px 14px;
   }
 
   .page-heading h1 {
-    font-size: 23px;
+    font-size: 27px;
   }
 
-  .wishlist-title {
+  .wishlist-container {
     padding: 16px;
   }
 
-  .card {
-    grid-template-columns: 100px minmax(0, 1fr);
-    gap: 14px;
-    padding: 16px 12px;
+  .products {
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
 
   .photo {
-    width: 100px;
-    height: 115px;
-  }
-
-  .details h3 {
-    font-size: 15px;
-    margin-bottom: 8px;
-  }
-
-  .location {
-    font-size: 12px;
-    margin-bottom: 10px;
-  }
-
-  .price {
-    font-size: 18px;
-    margin-bottom: 8px;
-  }
-
-  .actions {
-    grid-column: 1 / -1;
-    flex-direction: row;
-    gap: 10px;
+    height: 220px;
   }
 
   .actions button {
-    flex: 1;
-    padding: 12px 8px;
-  }
-
-  footer {
-    padding: 18px 12px;
-    line-height: 1.6;
+    padding: 12px 6px;
+    font-size: 13px;
   }
 }
