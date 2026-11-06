@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rentopedia - Rent Anything</title>
+<link rel="stylesheet" href="../../static/css/orderhistory.css">
+</head>
+<body>
+
+
+    <div class="header">
+    <h1>Rentopedia</h1>
+    
+    <form class="search-form" id="searchForm">
+        <input
+            type="search"
+            
+            placeholder="Search for items..."
+        
+        >
+        <button type="submit">Search</button>
+    </form>
+    <div class="head_btn">
+        <button class="Signbutton">Sign Up</button>
+        <button class="wishlist">♡</button>  
+        <button class="cart">🛒</button>
+        <button class="menu">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNpcmNsZS11c2VyLXJvdW5kIHByZXZpZXctaWNvbiI+PHBhdGggZD0iTTE3LjkyNSAyMC4wNTZhNiA2IDAgMCAwLTExLjg1MS4wMDEiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjExIiByPSI0Ii8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48L3N2Zz4=" alt="">
+        </button>
+    </div>
+    </div>
+
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <a href="index.html">🏠 Home</a>
+    <a href="#">📅 My Bookings</a>
+    <a href="#" class="active">🕒 Order History</a>
+    <a href="#">👤 Profile</a>
+    <a href="#">⚙️ Settings</a>
+    <a href="#">↩️ Logout</a>
+  </aside>
+
+  <main>
+    <h1>Order History</h1>
+    <p class="sub">View and manage your past and current rental bookings.</p>
+
+    <div class="tabs">
+      <button class="tab active" onclick="filterOrder('all', this)">All</button>
+      <button class="tab" onclick="filterOrder('pending', this)">Pending</button>
+      <button class="tab" onclick="filterOrder('confirmed', this)">Confirmed</button>
+      <button class="tab" onclick="filterOrder('completed', this)">Completed</button>
+      <button class="tab" onclick="filterOrder('cancelled', this)">Cancelled</button>
+    </div>
+
+    <div id="orders">
+
+      <!-- 1. Luxury Apartment -->
+      <div class="order" data-status="confirmed">
+        <div class="img"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400&q=80" alt="Luxury Apartment"></div>
+        <div class="info">
+          <h3>🏠 Luxury Apartment</h3>
+          <p>🏠 Home</p>
+          <p>Order ID: #RN1001</p>
+          <p>📅 Booked On: 15 Apr 2025</p>
+          <p>📅 Rental Period: 20 Apr 2025 - 20 May 2025</p>
+        </div>
+        <div class="right">
+          <span class="badge confirmed">Confirmed</span>
+          <p class="label">Total Amount</p>
+          <h2>₹ 25,000</h2>
+          <div class="btns">
+            <button class="btn-blue" onclick="viewDetails('Luxury Apartment')">👁 View Details</button>
+            <button class="btn-red" onclick="cancelOrder(this)">🚫 Cancel Booking</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Toyota Corolla -->
+      <div class="order" data-status="completed">
+        <div class="img"><img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?w=400&q=80" alt="Toyota Corolla"></div>
+        <div class="info">
+          <h3>🚗 Toyota Corolla</h3>
+          <p>🚗 Car</p>
+          <p>Order ID: #RN1002</p>
+          <p>📅 Booked On: 10 Apr 2025</p>
+          <p>📅 Rental Period: 12 Apr 2025 - 15 Apr 2025</p>
+        </div>
+        <div class="right">
+          <span class="badge completed">Completed</span>
+          <p class="label">Total Amount</p>
+          <h2>₹ 8,500</h2>
+          <div class="btns">
+            <button class="btn-blue" onclick="viewDetails('Toyota Corolla')">👁 View Details</button>
+            <button class="btn-outline" onclick="bookAgain('Toyota Corolla')">🔄 Book Again</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Royal Enfield Meteor -->
+      <div class="order" data-status="completed">
+        <div class="img"><img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=400&q=80" alt="Royal Enfield"></div>
+        <div class="info">
+          <h3>🏍️ Royal Enfield Meteor</h3>
+          <p>🏍️ Bike</p>
+          <p>Order ID: #RN1003</p>
+          <p>📅 Booked On: 5 Apr 2025</p>
+          <p>📅 Rental Period: 7 Apr 2025 - 10 Apr 2025</p>
+        </div>
+        <div class="right">
+          <span class="badge completed">Completed</span>
+          <p class="label">Total Amount</p>
+          <h2>₹ 3,200</h2>
+          <div class="btns">
+            <button class="btn-blue" onclick="viewDetails('Royal Enfield Meteor')">👁 View Details</button>
+            <button class="btn-outline" onclick="bookAgain('Royal Enfield Meteor')">🔄 Book Again</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. MacBook Air -->
+      <div class="order" data-status="cancelled">
+        <div class="img"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&q=80" alt="MacBook Air"></div>
+        <div class="info">
+          <h3>💻 MacBook Air</h3>
+          <p>💻 Electronics</p>
+          <p>Order ID: #RN1004</p>
+          <p>📅 Booked On: 28 Mar 2025</p>
+          <p>📅 Rental Period: 1 Apr 2025 - 5 Apr 2025</p>
+        </div>
+        <div class="right">
+          <span class="badge cancelled">Cancelled</span>
+          <p class="label">Total Amount</p>
+          <h2>₹ 6,000</h2>
+          <div class="btns">
+            <button class="btn-blue" onclick="viewDetails('MacBook Air')">👁 View Details</button>
+            <button class="btn-outline" onclick="bookAgain('MacBook Air')">🔄 Rebook</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Sofa Set -->
+      <div class="order" data-status="pending">
+        <div class="img"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80" alt="Sofa Set"></div>
+        <div class="info">
+          <h3>🛋️ Sofa Set</h3>
+          <p>🛋️ Furniture</p>
+          <p>Order ID: #RN1005</p>
+          <p>📅 Booked On: 20 Mar 2025</p>
+          <p>📅 Rental Period: 25 Mar 2025 - 25 Apr 2025</p>
+        </div>
+        <div class="right">
+          <span class="badge pending">Pending</span>
+          <p class="label">Total Amount</p>
+          <h2>₹ 4,800</h2>
+          <div class="btns">
+            <button class="btn-blue" onclick="viewDetails('Sofa Set')">👁 View Details</button>
+            <button class="btn-red" onclick="cancelOrder(this)">🚫 Cancel Booking</button>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </main>
+</div>
+
+<footer class="footer">
+
+        <div class="brand">
+            <div class="brand-title">
+                <h1>Rentopedia</h1>
+            </div>
+            <p>Rent Smarter. Live Better.</p>
+        </div>
+
+        <div class="why">
+                <h2>Why Choose Us?</h2>
+              
+
+                <div class="features">
+                    <div class="feature">
+                        <h3>Easy Browsing</h3>
+                        <p>Find what you need<br>in seconds.</p>
+                    </div>
+
+                    <div class="feature">
+                        <h3>Multiple Options</h3>
+                        <p>Wide range of categories<br>and items.</p>
+                    </div>
+
+                    <div class="feature">
+                        <h3>Transparent Pricing</h3>
+                        <p>No hidden charges.</p>
+                    </div>
+
+                    <div class="feature">
+                        <h3>Simple Interface</h3>
+                        <p>Clean and user-friendly<br>design.</p>
+                    </div>
+                </div>
+        
+
+
+        <nav class="links">
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#faq">Help & FAQ</a>
+            <a href="#terms">Terms & Conditions</a>
+            <a href="#privacy">Privacy Policy</a>
+        </nav>
+
+        
+
+
+        <p class="copyright">
+            © 2026 Rentopedia. All rights reserved.
+        </p>
+
+    </footer>
+    
+
+
+<script src="../../static/js/orderhistory.js"></script>
+</body>
+</html>
