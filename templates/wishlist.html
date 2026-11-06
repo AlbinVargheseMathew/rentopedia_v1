@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rentopedia-wishlist</title>
+    <link rel="stylesheet" href="../static/css/wishlist.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2 class="logo">Rentopedia</h2>
+        <nav>
+            <a href="" class="active">Explore</a>
+            <a href="" class="active">Wishlist</a>
+            <a href="" class="active">My Rentals</a>
+        </nav>
+    </header>
+
+    <main id="wishlist">
+        <div class="page-heading">
+            <h1>My Wishlist</h1>
+            <p>Your favorite item , saved for later</p>
+        </div>
+
+        <section class="wishlist-container">
+            <div class="wishlist-title">
+                <h2>Saved Items</h2>
+            </div>
+            <section class="products" id="products">
+                <article class="card" data-price="650">
+                    <div class="photo">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=500&q=85" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>Canon EOS Camera</h3>
+                        <p class="location">Thiruvananthapuram, Kerala</p>
+                        <p class="price">₹650 <small>/ day</small></p>
+                        <p class="available">Available for rent</p>
+                    </div>
+                    <div class="actions">
+                        <button class="remove-btn" aria-label="Remove Canon EOS Camera">Remove</button>
+                        <button class="rent-btn">Rent Now</button>
+                    </div>
+                </article>
+
+                <article class="card" data-price="700">
+                    <div class="photo">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=85" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>Laptop</h3>
+                        <p class="location">Ernakulam , Kerala</p>
+                        <p class="price">₹700 <small>/ day</small></p>
+                        <p class="available">Available for rent</p>
+                    </div>
+                    <div class="actions">
+                        <button class="remove-btn" aria-label="Remove laptop">Remove</button>
+                        <button class="rent-btn">Rent Now</button>
+                    </div>
+                </article>
+                <article class="card" data-price="300">
+                    <div class="photo">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=85" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>Smartphone</h3>
+                        <p class="location">Thrissur , Kerala</p>
+                        <p class="price">₹300 <small>/ day</small></p>
+                        <p class="available">Available for rent</p>
+                    </div>
+                    <div class="actions">
+                        <button class="remove-btn" aria-label="Remove Smartphone">Remove</button>
+                        <button class="rent-btn">Rent Now</button>
+                    </div>
+                </article>
+                <article class="card" data-price="2500">
+                    <div class="photo"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=500&q=85" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>Holiday House</h3>
+                        <p class="location">Kottayam , Kerala</p>
+                        <p class="price">₹2500 <small>/ day</small></p>
+                        <p class="available">Available for rent</p>
+                    </div>
+                    <div class="actions">
+                        <button class="remove-btn" aria-label="Remove Holiday House">Remove</button>
+                        <button class="rent-btn">Rent Now</button>
+                    </div>
+                </article>
+            </section>
+
+            <div class="empty" id="empty" hidden>
+                <h2>Your wishlist is empty</h2>
+                <p>Explore items and save your favourites here</p>
+                <a href="">Explore items</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>Rendopedia . Rent what you need, when you need it.</footer>
+    <script src="../static/js/wishlist.js"></script>
+</body>
+</html>
