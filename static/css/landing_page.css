@@ -1,15 +1,21 @@
 *{
-    margin: 10px;
-    font-family: sans-serif;
+    margin: 0%;
+    box-sizing: border-box;
+    
+    
 }
 
+/* header */
 
 .header{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 20px;
+    
+    
+    
 }
-
 
 .search-form {
     display: flex;
@@ -47,19 +53,14 @@
 
 
 .header h1 {
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: 50px;
     color: #1670e8 ;
 }
 
-
-.Loginbutton{
-    font-style: bold;
-    background-color:rgb(254, 254, 254);
-    color:rgb(0, 0, 0);
-    padding: 6px 20px;
-    font-size: 16px;
-    border:4px;
-    border-radius: 50px;
+.head_btn{
+  display:flex;
+  gap: 15px;
 }
 
 
@@ -67,24 +68,53 @@
     font-style: bold;
     background-color:#1670e8;
     color:white;
-    padding: 6px 20px;
+    height: 40px;
+    width: 75px;
     font-size: 16px;
-    border:4px;
+    border:none;
     border-radius: 50px;
 
 }
 
 .Signbutton:hover {
     background: #014eb3;
-}    
+} 
+
+
+.cart{
+    background-color:rgb(254, 254, 254);
+    font-size: 30px;
+    border:4px;
+    border-radius: 50px;
+    cursor: pointer;
+}
 
 
 .menu{
     background-color:rgb(254, 254, 254);
-    color:rgb(0, 0, 0);
-    font-size: 25px;
+    font-size: 30px;
     border:4px;
     border-radius: 50px;
+    cursor: pointer;
+
+}
+
+.wishlist{
+    background-color:rgb(254, 254, 254);
+    font-size: 30px;
+    border:4px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+
+
+/* main */
+
+.main{
+  margin:30px;
+  font-family: sans-serif;
+
 
 }
 
@@ -120,30 +150,160 @@
   
 }
 
+/* card */
+
+.img2{
+  width: 100px;
+}
+
+.img3{
+  width: 100px;
+}
+
 
 
 .card-container{
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   
+  
+}
+
+.card h2{
+  color: #000;
+}
+
+.card p{
+   color: #3c434b;
+  font-size: 15px;
+}
+
+.card2 h2{
+  color: #000;
+}
+
+.card-h{
+  position: relative;
+  margin-bottom: 44px;
+  margin-left: 35px;
+  display: flex;
+  justify-content:space-between ;
+  
+}
+
+.card-h a{
+  text-decoration: none;  
+  
+}
+
+.card-h h1{
+  position: absolute;
+  left:-30px;
 }
 
 
+.card-h h3{
+  position: absolute;
+  left: -30px;
+  bottom: -34px;
+  color: #65768a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
 .card{
+  position: relative;
   text-align: center;
-  height: 230px;
+  height: 220px;
   background:#d0e2e2f2;
-  border: 2px solid #fff;
+  border: none;
   border-radius: 25px;
-  box-shadow: 0 1px 3px #000;
+  padding: 40px;
+  width: 220px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  
  
 }
 
-.detailsbtn a{
-  text-decoration: none;
+.card button{
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #e9f0f0f2;
+    color:     #1670e8;
+
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #1670e8;
+    color: white;
+    transition: 0.3s;
 }
 
 
+.card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+
+
+.card2{
+  
+  height: 350px;
+  background:#d0e2e2f2;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  padding: 15px;
+  width: 300px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  line-height: 25px;
+ 
+}
+
+.card2:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card2 img{
+  padding: 20px;
+  position: relative;
+  background-color: #f0fdfc;
+  border: none;
+  border-radius: 10px;
+  height: 190px;
+  width: 268px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  
+}
+
+
+.card-details{
+  text-align: left;
+  padding: 10px 5px;
+}
+
+.card-details a{
+  font-size: 12px;
+  text-decoration: none;
+  color: #000;
+}
+
+
+.card button:hover{
+    background-color:#1670e8;
+    color: #fff;
+}
 
 
 .rentals{
@@ -152,57 +312,40 @@
   
 }
 
-.detailsbtn{
-    font-style: bold;
+.card2 button:hover{
     background-color:#fff;
-    color:#000;
+    color: #000;
+}
+
+.detailsbtn{
+  width: 268px;
+    font-style: bold;
+    background-color:#1670e8;
+    color:#fff;
     padding: 6px 20px;
     font-size: 16px;
-    border:4px;
+    border:none;
     border-radius: 50px;
 
 }
 
-.card button:hover{
-    background-color:#1670e8;
-    color: #fff;
+
+.detailsbtn a{
+  text-decoration: none;
 }
 
 
 
-
-
-.container {
-  max-width: 1440px;
-  margin: auto;
-  background: #fff;
-  overflow: hidden;
-  border-radius: 0 0 18px 18px;
-}
 
 /* Information section */
 
 .information {
   display: grid;
-  grid-template-columns: 1.08fr 1fr;
   padding: 35px;
-  background: #f8fafc;
+  
 }
 
-.how {
-  padding-right: 35px;
-  border-right: 1px solid #dce4ec;
-}
 
-.why {
-  padding-left: 35px;
-}
-
-h2 {
-  font-size: 23px;
-  margin-bottom: 8px;
-  color: #17283a;
-}
 
 .subtitle {
   color: #65768a;
@@ -212,13 +355,17 @@ h2 {
 
 /* How it works */
 
+.how h2{
+  margin-top: 20px;
+}
+
 .steps {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  
 }
 
 .step {
-  padding-right: 18px;
+  padding: 15px;
   min-width: 0;
 }
 
@@ -251,6 +398,10 @@ h2 {
 
 /* Why choose us */
 
+.why h2{
+  padding-bottom: 30px;
+}
+
 .features {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -258,8 +409,7 @@ h2 {
 
 .feature {
   text-align: center;
-  padding: 0 12px;
-  min-width: 0;
+  
 }
 
 
@@ -274,16 +424,19 @@ h2 {
   line-height: 1.8;
 }
 
+
 /* Footer */
 
 .footer {
+  font-family: sans-serif;
+  gap: 20px;
   background:#17283a;
   color: #fff;
   padding: 36px 5.4% 55px;
   display: grid;
   position: relative;
   min-height: 150px;
-  border-radius: 0 0 18px 18px;
+  box-sizing: border-box;
 }
 
 .brand-title {
@@ -292,6 +445,7 @@ h2 {
   gap: 10px;
   font-size: 22px;
   font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 
