@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Details | Rentopedia</title>
+  <link rel="stylesheet" href="../../static/css/order_details.css">
+</head>
+<body>
+
+    <header class="header">
+    <h1>
+        <a href="#">Rentopedia</a>
+    </h1>
+
+    <form class="search-form" id="searchForm">
+        <input type="search" name="search" placeholder="Search for items...">
+        <button type="submit" class="search-btn" >
+          <img src="../../static/images/order_details/search.svg" alt="search_icon" >
+        </button>
+    </form>
+
+    <div class="head_btn">
+        <button class="wishlist" type="button">
+          <img src="../../static/images/order_details/wishlist.svg" alt="wishlist-icon">
+        </button>
+
+        <button class="cart" type="button">
+          <img src="../../static/images/order_details/shopping-cart.svg" alt="shopping-cart">
+        </button>
+
+        <button class="profile" type="button">
+          <img src="../../static/images/order_details/user-round.svg" alt="profile">
+        </button>
+    </div>
+
+</header>
+
+
+    <main class="order_details_main">
+      <section class="page_heading">
+        <p>YOUR RENTAL</p>
+        <h1>Order Details</h1>
+        <p>Review your booking information and rental status.</p>
+      </section>
+
+      <section class="order_info">
+        <div>
+          <p>Booking ID</p>
+          <h2>#RTP-2026-1048</h2>
+        </div>
+
+        <div>
+          <p>Booked On</p>
+          <strong>16 Oct 2026</strong>
+        </div>
+
+        <div>
+          <p>Payment Status</p>
+          <strong>Paid Successfully</strong>
+        </div>
+
+        <div>
+          <p>Booking Status</p>
+          <strong>Confirmed</strong>
+        </div>
+      </section>
+
+      <section class="booking_progress">
+            <h2>Booking Activity</h2>
+            <div class="timeline">
+
+              <div class="timeline_item">
+                <span class="completed">✓</span>
+                <div>
+                  <h3>Request Submitted</h3>
+                  <p>16 Oct 2026 - 9:30 AM</p>
+                </div>
+              </div>
+
+              <div class="timeline_item">
+                <span class="completed">✓</span>
+                <div>
+                  <h3>Booking Approved</h3>
+                  <p>16 Oct 2026 - 2:15 PM</p>
+                </div>
+              </div>
+
+              <div class="timeline_item">
+                <span>3</span>
+                <div>
+                  <h3>Ready for Pickup</h3>
+                  <p>Waiting for update</p>
+                </div>
+              </div>
+
+              <div class="timeline_item">
+                <span>4</span>
+                <div>
+                  <h3>Item Collected</h3>
+                </div>
+              </div>
+
+              <div class="timeline_item">
+                <span>5</span>
+                <div>
+                  <h3>Item Returned</h3>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+      <div class="details_grid">
+
+        <div class="main_column">
+          
+          <section class="product_card">
+            <h2>Product Details</h2>
+
+              <div class="product_content">
+
+                <div class="product_image">
+                  <img src="../../static/images/product_details/iphone_main_image.png" alt="Apple iPhone 18 Pro">
+                </div>
+
+                <div class="product_info">
+                  <p>Mobiles & Accessories</p>
+                  <h3>Apple iPhone 18 Pro</h3>
+                  <p>256 GB - Deep Blue</p>
+                  <p class="rental_price">Rental Price: ₹1,200 / Day</p>
+                  <p>Rental Duration: 3 Days</p>
+                  <p>Quantity: 1 Item</p>
+                  <p>Provider: Mobile Hub Rentals</p>
+                 </div>
+
+              </div>
+          </section>
+
+          
+          <section class="rental_schedule">
+            <h2>Rental Schedule</h2>
+
+            <div class="schedule_details">
+
+              <div class="pickup_details">
+                <h3>Pickup Date & Time</h3>
+                <p>20 Oct 2026 - 10:00 AM</p>
+              </div>
+
+              <div class="return_details">
+                <h3>Return Date & Time</h3>
+                <p>23 Oct 2026 - 10:00 AM</p>
+              </div>
+            </div>
+
+          </section>
+
+          <section class="pickup_info">
+            <h2>Pickup Information</h2>
+            <h3>Mobile Hub Rentals</h3>
+            <p class="store_address">
+              <img src="../../static/images/order_details/location-pin.svg" alt="location_icon" class="location_icon">
+              Main Road, Thrissur, Kerala 680001
+            </p>
+            <p>Please bring a valid photo ID when collecting your item.</p>
+          </section>
+
+        </div>
+
+        <div class="side_column">
+          <section class="payment_summary">
+          <h2>Payment Summary</h2>
+
+            <div class="detail_pair">
+              <span>Rental Fee (3 Days)</span>
+              <strong>₹3,600</strong>
+            </div>
+
+            <div class="detail_pair">
+              <span>Service Fee</span>
+              <strong>₹150</strong>
+            </div>
+
+            <div class="detail_pair">
+              <span>Security Deposit</span>
+              <strong>₹500</strong>
+            </div>
+
+            <div class="detail_pair">
+              <span>Discount</span>
+              <strong>-₹200</strong>
+            </div>
+
+            <div class="summary_total">
+              <span>Total Amount</span>
+              <strong>₹4,050</strong>
+            </div>
+          </section>
+
+          
+          <section class="booking_actions">
+            <h2>Booking Actions</h2>
+            <button type="button" class="download_receipt" id="download_receipt">
+              Download Receipt
+            </button>
+
+            <button type="button" class="contact_provider" id="contact_provider">
+              Contact Provider
+            </button>
+
+            <button type="button" class="cancel_booking" id="cancel_booking">
+              Cancel Booking
+            </button>
+          </section>
+
+          <section class="help_section">
+            <h3>Need Help?</h3>
+            <p>Questions about your booking?</p>
+
+            <a href="mailto:support@rentopedia.example">
+              Contact Support
+            </a>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    
+<footer class="footer">
+
+    <!-- Brand section -->
+    <div class="brand">
+        <div class="brand-title">
+            <h1>Rentopedia</h1>
+        </div>
+        <p>Rent Smarter. Live Better.</p>
+
+            <!-- Why Choose Us section -->
+    <div class="why">
+        <h2>Why Choose Us?</h2>
+
+        <div class="features">
+            <div class="feature">
+                <h3>Easy Browsing</h3>
+                <p>Find what you need<br>in seconds.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Multiple Options</h3>
+                <p>Wide range of categories<br>and items.</p>
+            </div>
+            
+            <div class="feature">
+                <h3>Transparent Pricing</h3>
+                <p>No hidden charges.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Simple Interface</h3>
+                <p>Clean and user-friendly<br>design.</p>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+
+    <!-- Footer navigation -->
+    <nav class="links">
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#faq">Help & FAQ</a>
+        <a href="#terms">Terms & Conditions</a>
+        <a href="#privacy">Privacy Policy</a>
+    </nav>
+
+    <!-- Copyright -->
+    <p class="copyright">
+        © 2026 Rentopedia. All rights reserved.
+    </p>
+
+</footer>
+
+  
+</body>
+</html>
