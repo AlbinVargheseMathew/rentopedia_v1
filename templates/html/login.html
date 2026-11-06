@@ -1,39 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Rentopedia|login</title>
     <link rel="stylesheet" href="../../static/css/login.css">
-    
+   
 </head>
-<body>
-    <main class="page">
-    <section class="login-page">
-        <a class="brand" href="#">Rentopedia<span>.</span></a>
 
-        <div class="intro">
-            <p class="eyebrow">Welcome back</p>
-            <h1>Find your place<br>to belong.</h1>
-            <p class="description">Login in to explore beautiful rental homes and find a space that feel like yours</p>
+<body>
+
+    <div class="login-page">
+
+        <div class="login-section">
+            <a href="#" class="brand">Rentopedia</a>
+            <p class="tagline">RENT SMART.LIVE BETTER.</p>
+            <h1>Welcome back!</h1>
+            <p class="description">Find everything you need,all in one place.</p>
+
+            <div class="categories">
+                <span>🏠Homes</span>
+                <span>🚗Cars & Bikes</span>
+                <span>📱Electronics & Furniture</span>
+
+            </div>
+
+            <form id="login-form">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <a href="#" class="forgot">Forgot password</a>
+                <button type="submit">Sign in</button>
+
+            </form>
+
+            <p class="register-link">Don't have an account?
+            <a href="register.html">Register</a>
+            </p>
+        </div>
+
+        <div class="image-section">
+            <div class="image-slider">
+                <div class="slide-active">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaO9FCjEFe3uCDJIdlJmJXbpB8XhfKR9CwR5uRhN1NjA&s=10" alt="Beautiful rental home">
+                    <div class="image-caption">
+                        <h2>Find Beautiful Rental Homes</h2>
+                        <p>Explore comfortable spaces that feel like home.</p>
+                    </div>
+
+                </div>
+
+                <div class="slide">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsW6SJbvBTqBPfuIgqbwBd0e0_3QSUSBfvZZr45sw_5Q&s=10" alt="Rental Cars & Bikes">
+                    <div class="image-caption">
+                        <h2>Rental Cars & Bikes</h2>
+                        <p>Find your ride for every journey</p>
+
+                    </div>
+
+                </div>
+
+                <div class="slide">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrbpI_ftUHEyk6qP3JRQIhSrjLy_0bjArQeeSauy2VCg&s=10" alt="📱Electronics devices for rent">
+                    <div class="image-caption">
+                    <h2>Electronics Made Easy</h2>
+                    <p>Get the gadgets you need,when you need them.</p>
+                        
+                 </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT00P4Y0yNYZfzAvkAaLokP_BVDd-4LkbzNV6mRZyBpvQ&s=10" alt="Modern furniture">
+                    <div class="image-caption">
+                        <h2>Furniture for Every Space</h2>
+                        <p>Make your space comfortable and beautiful</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
 
         </div>
 
-        <form class="login-form">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" placeholder="Enter your email" required>
 
-            <label for="password">Password</label>
-            <input type="password" id="password" placeholder="Enter your password" required>
-            <a href="#" class="forget">Forgot password?</a>
-            <button type="submit">Sign in</button>
-        </form>
+    </div>
 
-    </section>
-    
-    
 
-    
-</main>
+ <script src="../../static/js/login.js"></script>
 </body>
+
 </html>
