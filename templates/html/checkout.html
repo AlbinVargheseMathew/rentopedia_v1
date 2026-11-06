@@ -1,118 +1,120 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rentopedia | Checkout</title>
     <link rel="stylesheet" href="../../static/css/checkout.css">
 </head>
+
 <body>
 
-<header class="navbar">
-    <a href="#" class="logo">Rentopedia</a>
-    <nav>
-        <a href="#">Home</a>
-        <a href="#">Categories</a>
-        <a href="#">My Cart</a>
-        <a href="#">Profile</a>
-    </nav>
-</header>
+    <div class="header">
+        <h1>Rentopedia</h1>
 
-<div class="heading">
-    <h1>Checkout</h1>
-    <p>Complete your rental booking</p>
-</div>
+        <form class="search-form" id="searchForm">
+            <input type="search" placeholder="Search for items...">
+            <button type="submit">Search</button>
+        </form>
+        <div class="head_btn">
+            <button class="Signbutton">Sign Up</button>
+            <button class="wishlist">♡</button>
+            <button class="cart">🛒</button>
+            <button class="menu">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNpcmNsZS11c2VyLXJvdW5kIHByZXZpZXctaWNvbiI+PHBhdGggZD0iTTE3LjkyNSAyMC4wNTZhNiA2IDAgMCAwLTExLjg1MS4wMDEiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjExIiByPSI0Ii8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48L3N2Zz4="
+                    alt="">
+            </button>
+        </div>
+    </div>
 
-<main class="checkout">
+    <div class="heading">
+        <h1>Checkout</h1>
+        <p>Complete your rental booking</p>
+    </div>
 
-    <form class="checkout-form">
+    <main class="checkout">
 
         <section class="card">
             <h2>Customer Details</h2>
 
-            <label>Full Name</label>
-            <input type="text" id="name" class="form" required placeholder="Enter your name">
+            <form id="details-row">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
 
-            <label>Email Address</label>
-            <input type="email" id="email" class="form" required placeholder="Enter your email">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="10-digit phone number" required>
 
-            <label>Phone Number</label>
-            <input type="tel" id="phone" required class="form"
-                   placeholder="10-digit phone number">
+                <label for="address">Address</label>
+                <textarea id="address" placeholder="Enter your address"></textarea>
 
-            <label>Delivery Address</label>
-            <textarea id="address" required class="form"
-                      placeholder="Enter your complete address"></textarea>
+                <button type="submit" id="save-details" class="save">Save Details</button>
+                <p id="save-message"></p>
+            </form>
         </section>
 
         <section class="card">
             <h2>Rental Details</h2>
-
-            <label>Rental Start Date</label>
-            <input type="date" id="start-date" class="form" required>
-
-            <label>Return Date</label>
-            <input type="date" id="return-date" class="form" required>
+            <div class="dete-details"></div>
+            <div>
+                <label for="start-date">Start Date</label>
+                <input type="date" id="start-date">
+            </div>
+            <div>
+                <label for="return-date">Return Date</label>
+                <input type="date" id="return-date">
+            </div>
+            </div>
         </section>
 
         <section class="card">
             <h2>Payment Method</h2>
 
             <label class="payment-option">
-                <input type="radio" name="payment"
-                       value="UPI" required>
+                <input type="radio" name="payment" value="UPI" required>
                 UPI
             </label>
 
-            <label class="payment-option">
-                <input type="radio" name="payment"
-                       value="Cash on Delivery">
-                Cash on Delivery
-            </label>
         </section>
-
-        <button type="submit" class="confirm">
+        <!-- confirm booking -->
+        <h2 type="submit" class="confirm">
             Confirm Booking
-        </button>
+        </h2>
 
-        <p class="message" role="status"></p>
+        <button type="button" id="place-order">Place Order</button>
 
-    </form>
+        <!-- order summary -->
 
-    <div class="card summary">
-        <h2>Order Summary</h2>
+        <aside class="card summary">
+            <h2>Order Summary</h2>
+            <img class="img" src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400">
 
-        <div class="order-items">
+            <div class="order-items"></div>
 
-        <hr>
+            <hr>
+            <div class="price">
+                <span>Rental Subtotal</span>
+                <strong id="subtotal">₹1000</strong>
+            </div>
+            <div class="price">
+                <span>Security Deposit</span>
+                <strong id="deposit">₹500</strong>
+            </div>
 
-        <p>Rental Subtotal:
-            <strong id="subtotal">₹0</strong>
-        </p>
+            <div>
+                <span>Total Amount</span>
+                <strong id="total">₹1500</strong>
+            </div>
 
-        <p>Security Deposit:
-            <strong id="deposit">₹500</strong>
-        </p>
 
-        <hr>
+            <p class="note">
+                Security deposit is refundable according to
+                the rental terms.
+            </p>
+        </aside>
 
-        <h3>Total Amount:
-            <strong id="total">₹3000</strong>
-        </h3>
-        </div>
+        <script src="../../static/js/checkout.js"></script>
 
-        <p class="note">
-            Security deposit is refundable according to
-            the rental terms.
-        </p>
-    </div>
-
-</main>
-    <footer class="footer">
-        <p>© 2026 Rentopedia | Rent Smart, Live Better</p>
-    </footer>
-
-<script src="../../static/js/checkout.js"></script>
 </body>
+
 </html>
