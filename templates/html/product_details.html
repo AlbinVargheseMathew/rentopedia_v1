@@ -10,19 +10,32 @@
 <body>
     
     <!-- top nav section -->
-    <header class="product_details_header">
-        <div class="header_brand">
-            <button>Rentopedia .</button>
-         </div>
+        <header class="header">
+    <h1>
+        <a href="#">Rentopedia</a>
+    </h1>
 
-        <div class="header_search">
-            <input type="text" class="pd_search_bar" id="pd_search_bar" name="pd_search_bar" placeholder="Search for Products">
-        </div>
+    <form class="search-form" id="searchForm">
+        <input type="search" name="search" placeholder="Search for items...">
+        <button type="submit" class="search-btn" >
+          <img src="../../static/images/order_details/search.svg" alt="search_icon" >
+        </button>
+    </form>
 
-        <div class="header_actions">
-            <button class="profile_button">Profile</button>
-            <button class="cart_button">Cart</button>
-        </div>
+    <div class="head_btn">
+        <button class="wishlist" type="button">
+          <img src="../../static/images/order_details/wishlist.svg" alt="wishlist-icon">
+        </button>
+
+        <button class="cart" type="button">
+          <img src="../../static/images/order_details/shopping-cart.svg" alt="shopping-cart">
+        </button>
+
+        <button class="profile" type="button">
+          <img src="../../static/images/order_details/user-round.svg" alt="profile">
+        </button>
+    </div>
+
     </header>
 
     <!-- contains the product details -->
@@ -205,23 +218,58 @@
 
     <!-- Footer -->
     
-<footer class="product_details_footer">
-    <div class="footer_brand">
-        <h2>Rentopedia .</h2>
-        <p>Short-term rentals made simple.</p>
+<footer class="footer">
+
+    <!-- Brand section -->
+    <div class="brand">
+        <div class="brand-title">
+            <h1>Rentopedia</h1>
+        </div>
+        <p>Rent Smarter. Live Better.</p>
+
+            <!-- Why Choose Us section -->
+    <div class="why">
+        <h2>Why Choose Us?</h2>
+
+        <div class="features">
+            <div class="feature">
+                <h3>Easy Browsing</h3>
+                <p>Find what you need<br>in seconds.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Multiple Options</h3>
+                <p>Wide range of categories<br>and items.</p>
+            </div>
+            
+            <div class="feature">
+                <h3>Transparent Pricing</h3>
+                <p>No hidden charges.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Simple Interface</h3>
+                <p>Clean and user-friendly<br>design.</p>
+            </div>
+        </div>
     </div>
 
-    <div class="footer_support">
-        <h3>Help & Support</h3>
-        <a href="#">Contact Us</a>
-        <a href="#">FAQs</a>
     </div>
 
-    <div class="footer_policies">
-        <h3>Policies</h3>
-        <a href="#">Rental Terms</a>
-        <a href="#">Privacy Policy</a>
-    </div>
+
+    <!-- Footer navigation -->
+    <nav class="links">
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#faq">Help & FAQ</a>
+        <a href="#terms">Terms & Conditions</a>
+        <a href="#privacy">Privacy Policy</a>
+    </nav>
+
+    <!-- Copyright -->
+    <p class="copyright">
+        © 2026 Rentopedia. All rights reserved.
+    </p>
 
 </footer>
 
