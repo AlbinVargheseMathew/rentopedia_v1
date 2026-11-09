@@ -1,169 +1,364 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Product Listings</title>
-    <link rel="stylesheet" href="../../static/css/product_listing.css">
+    <link rel="stylesheet" href="../../static/css/product_listing.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>
+        <a href="#">Rentopedia</a>
+      </h1>
 
-</head>
-<body>
+      <form class="search-form" id="searchForm">
+        <input type="search" id="pl_search_bar" name="search" placeholder="Search for items..." />
+        <button type="submit" class="search-btn">
+          <img
+            src="../../static/images/order_details/search.svg"
+            alt="search_icon"
+          />
+        </button>
+      </form>
 
-    <header class="product_listing_header">
-        <div class="header_brand">
-            <button>Rentopedia .</button>
-         </div>
+      <div class="head_btn">
+        <button class="wishlist" type="button">
+          <img
+            src="../../static/images/order_details/wishlist.svg"
+            alt="wishlist-icon"
+          />
+        </button>
 
-        <div class="header_search">
-            <input type="text" class="pl_search_bar" id="pl_search_bar" name="pl_search_bar" placeholder="Search for Products">
-        </div>
+        <button class="cart" type="button">
+          <img
+            src="../../static/images/order_details/shopping-cart.svg"
+            alt="shopping-cart"
+          />
+        </button>
 
-        <div class="header_actions">
-            <button class="profile_button">Profile</button>
-            <button class="cart_button">Cart</button>
-        </div>
+        <button class="profile" type="button">
+          <img
+            src="../../static/images/order_details/user-round.svg"
+            alt="profile"
+          />
+        </button>
+      </div>
     </header>
 
-
     <main>
-        <section class="product_listing_filter">
-            <div class="pl_category_filter">
-                <label for="category_dropdown">Category</label>
-                <select id="category_dropdown" name="category_dropdown">
-                    <option value="all-categories">All Categories</option>
-                    <option value="home-appliances">Home Appliances</option>
-                    <option value="property">Property</option>
-                    <option value="tools">Tools</option>
-                    <option value="electronics">Electronics</option>
-                    <option value="vehicles">Vehicles</option>
-                </select>
-            </div>
+      <section class="product_listing_filter">
+        <div class="pl_sort_filter">
+    <label>Sort By:</label>
 
-            <div class="pl_sort_filter">
-                <label for="sort_dropdown">Sort By</label>
-                <select id="sort_dropdown" name="sort_dropdown">
-                    <option value="recommended">Recommended</option>
-                    <option value="name-asc">Name: A to Z</option>
-                    <option value="name-desc">Name: Z to A</option>
-                </select>
-            </div>
+    <div class="sort_options">
+        <button type="button" class="sort_option active"
+            data-sort="recommended">
+            Recommended
+        </button>
 
-            <button type="button" class="clear_filters"> Reset </button>
-        </section>
+        <button type="button" class="sort_option"
+            data-sort="name-asc">
+            Name: A to Z
+        </button>
 
+        <button type="button" class="sort_option"
+            data-sort="name-desc">
+            Name: Z to A
+        </button>
+    </div>
+</div>
+
+        <button type="button" class="clear_filters">Reset</button>
+      </section>
+
+      <div class="product_page_layout">
+        <aside class="category_sidebar">
+          <h3>Browse Categories</h3>
+
+          <div class="sidebar_category">
+            <button type="button" class="category_toggle">
+              Electronics
+              <span>⌄</span>
+            </button>
+
+            <ul class="subcategory_list">
+              <li><a href="#">Televisions</a></li>
+              <li><a href="#">Phones</a></li>
+              <li><a href="#">Cameras</a></li>
+              <li><a href="#">Laptops</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar_category">
+            <button type="button" class="category_toggle">
+              Furniture
+              <span>⌄</span>
+            </button>
+            <ul class="subcategory_list">
+              <li><a href="#">Sofas</a></li>
+              <li><a href="#">Chairs</a></li>
+              <li><a href="#">Tables</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar_category">
+            <button type="button" class="category_toggle">
+              Vehicles
+              <span>⌄</span>
+            </button>
+            <ul class="subcategory_list">
+              <li><a href="#">Cars</a></li>
+              <li><a href="#">Bikes</a></li>
+              <li><a href="#">Cycles</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar_category">
+            <button type="button" class="category_toggle">
+              Properties
+              <span>⌄</span>
+            </button>
+            <ul class="subcategory_list">
+              <li><a href="#">Apartments</a></li>
+              <li><a href="#">Houses</a></li>
+              <li><a href="#">Villas</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar_category">
+            <button type="button" class="category_toggle">
+              Tools
+              <span>⌄</span>
+            </button>
+            <ul class="subcategory_list">
+              <li><a href="#">Power Tools</a></li>
+              <li><a href="#">Hand Tools</a></li>
+              <li><a href="#">Machines</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar_filter">
+    <h4>Availability</h4>
+
+    <label class="filter_option">
+        <input type="checkbox" id="available_filter">
+        Available
+    </label>
+
+    <label class="filter_option">
+        <input type="checkbox" id="unavailable_filter">
+        Unavailable
+    </label>
+</div>
+        </aside>
 
         <section class="product_listings">
-            <div class="product_grid">
-
-            <div class="product_card" data-keywords="chair office furniture ergonomic">
-                <img src="../../static/images/product_listings/office-chair.jpg" alt="Featherlite office chair">
-                <h3>Featherlite Amaze Project Arm Chair</h3>
-                <p class="product_category">Home Appliances</p>
-                <p class="product_price">₹500/week</p>
-                <span class="product_availability">Available</span>
-                <a href="product_details.html" class="view_details_button">View Details</a>
+          <div class="product_grid">
+            <div
+              class="product_card"
+              data-keywords="chair office furniture ergonomic"
+              data-subcategory="chairs"
+            >
+              <img
+                src="../../static/images/product_listings/office-chair.jpg"
+                alt="Featherlite office chair"
+              />
+              <h3>Featherlite Amaze Project Arm Chair</h3>
+              <p class="product_category">Furniture</p>
+              <p class="product_price">₹500/week</p>
+              <span class="product_availability">Available</span>
+              <a href="product_details.html" class="view_details_button"
+                >View Details</a
+              >
             </div>
 
-        
-            <div class="product_card" data-keywords="sofa couch furniture seating">
-                <img src="../../static/images/product_listings/sofa.jpg" alt="Beige fabric sofa set">
-                <h3>Helios Emily Fabric 3+1 Seater Sofa Set</h3>
-                <p class="product_category">Home Appliances</p>
-                <p class="product_price">₹1,000/week</p>
-                <span class="product_availability">Available</span>
-                <a href="product_details.html" class="view_details_button">View Details</a>
+            <div
+              class="product_card"
+              data-keywords="sofa couch furniture seating"
+              data-subcategory="sofas"
+            >
+              <img
+                src="../../static/images/product_listings/sofa.jpg"
+                alt="Beige fabric sofa set"
+              />
+              <h3>Helios Emily Fabric 3+1 Seater Sofa Set</h3>
+              <p class="product_category">Furniture</p>
+              <p class="product_price">₹1,000/week</p>
+              <span class="product_availability">Available</span>
+              <a href="product_details.html" class="view_details_button"
+                >View Details</a
+              >
             </div>
 
-        
-            <div class="product_card" data-keywords="room apartment house accommodation">
-                <img src="../../static/images/product_listings/room.jpg" alt="Room available for rent">
-                <h3>1BHK Room for Rent</h3>
-                <p class="product_category">Property</p>
-                <p class="product_price">₹9,000/month</p>
-                <span class="product_availability">Available</span>
-                <a href="product_details.html" class="view_details_button">View Details</a>
+            <div
+              class="product_card"
+              data-keywords="room apartment house accommodation"
+              data-subcategory="apartments"
+            >
+              <img
+                src="../../static/images/product_listings/room.jpg"
+                alt="Room available for rent"
+              />
+              <h3>1BHK Room for Rent</h3>
+              <p class="product_category">Properties</p>
+              <p class="product_price">₹9,000/month</p>
+              <span class="product_availability">Available</span>
+              <a href="product_details.html" class="view_details_button"
+                >View Details</a
+              >
             </div>
 
-        
-            <div class="product_card" data-keywords="drill machine tools bosch power tool">
-                <img src="../../static/images/product_listings/drill-machine.jpg" alt="BOSCH drill machine">
-                <h3>BOSCH GSB 500 RE Drill Machine</h3>
-                <p class="product_category">Tools</p>
-                <p class="product_price">₹500/day</p>
-                <span class="product_availability">Available</span>
-                <a href="product_details.html" class="view_details_button">View Details</a>
+            <div
+              class="product_card"
+              data-keywords="drill machine tools bosch power tool"
+              data-subcategory="power-tools"
+            >
+              <img
+                src="../../static/images/product_listings/drill-machine.jpg"
+                alt="BOSCH drill machine"
+              />
+              <h3>BOSCH GSB 500 RE Drill Machine</h3>
+              <p class="product_category">Tools</p>
+              <p class="product_price">₹500/day</p>
+              <span class="product_availability unavailable">
+                Unavailable
+                </span>
+              <a href="product_details.html" class="view_details_button"
+                >View Details</a
+              >
             </div>
 
-        
-            <div class="product_card" data-keywords="iphone apple mobile phone smartphone">
-                <img src="../../static/images/product_listings/iphone.jpg" alt="Burgundy iPhone">
-                <h3>iPhone 18 Pro - Burgundy</h3>
-                <p class="product_category">Electronics</p>
-                <p class="product_price">₹2,500/day</p>
-                <span class="product_availability">Available</span>
-                <a href="product_details.html" class="view_details_button">View Details</a>
+            <div
+              class="product_card"
+              data-keywords="iphone apple mobile phone smartphone"
+              data-subcategory="phones"
+            >
+              <img
+                src="../../static/images/product_listings/iphone.jpg"
+                alt="Burgundy iPhone"
+              />
+              <h3>iPhone 18 Pro - Burgundy</h3>
+              <p class="product_category">Electronics</p>
+              <p class="product_price">₹2,500/day</p>
+              <span class="product_availability">Available</span>
+              <a href="product_details.html" class="view_details_button"
+                >View Details</a
+              >
             </div>
 
-        
-            <div class="product_card" data-keywords="macbook laptop apple computer notebook">
-                <img src="../../static/images/product_listings/macbook.jpg" alt="Apple MacBook Air laptop">
-                <h3>Apple MacBook Air 15-inch</h3>
-                <p class="product_category">Electronics</p>
-                <p class="product_price">₹2,000/day</p>
-                <span class="product_availability">Available</span>
-                <a href="product_details.html" class="view_details_button">View Details</a>
+            <div
+              class="product_card"
+              data-keywords="macbook laptop apple computer notebook"
+              data-subcategory="laptops"
+            >
+              <img
+                src="../../static/images/product_listings/macbook.jpg"
+                alt="Apple MacBook Air laptop"
+              />
+              <h3>Apple MacBook Air 15-inch</h3>
+              <p class="product_category">Electronics</p>
+              <p class="product_price">₹2,000/day</p>
+              <span class="product_availability">Available</span>
+              <a href="product_details.html" class="view_details_button"
+                >View Details</a
+              >
             </div>
 
-        
-            <div class="product_card" data-keywords="scooter suzuki bike two wheeler vehicle">
-                <img src="../../static/images/product_listings/scooter.png" alt="Suzuki Access 125 scooter">
-                <h3>Suzuki Access 125</h3>
-                <p class="product_category">Vehicles</p>
-                <p class="product_price">₹350/day</p>
-                <span class="product_availability">Available</span>
-                <a href="product_details.html" class="view_details_button">View Details</a>
+            <div
+              class="product_card"
+              data-keywords="scooter suzuki bike two wheeler vehicle"
+              data-subcategory="bikes"
+            >
+              <img
+                src="../../static/images/product_listings/scooter.png"
+                alt="Suzuki Access 125 scooter"
+              />
+              <h3>Suzuki Access 125</h3>
+              <p class="product_category">Vehicles</p>
+              <p class="product_price">₹350/day</p>
+              <span class="product_availability">Available</span>
+              <a href="product_details.html" class="view_details_button"
+                >View Details</a
+              >
             </div>
 
-        
-            <div class="product_card" data-keywords="car toyota vehicle suv innova crysta">
-                <img src="../../static/images/product_listings/car.jpg" alt="Toyota Innova Crysta">
-                <h3>Toyota Innova Crysta</h3>
-                <p class="product_category">Vehicles</p>
-                <p class="product_price">₹2,000/day</p>
-                <span class="product_availability">Available</span>
-                <a href="product_details.html" class="view_details_button">View Details</a>
+            <div
+              class="product_card"
+              data-keywords="car toyota vehicle suv innova crysta"
+              data-subcategory="cars"
+            >
+              <img
+                src="../../static/images/product_listings/car.jpg"
+                alt="Toyota Innova Crysta"
+              />
+              <h3>Toyota Innova Crysta</h3>
+              <p class="product_category">Vehicles</p>
+              <p class="product_price">₹2,000/day</p>
+              <span class="product_availability">Available</span>
+              <a href="product_details.html" class="view_details_button"
+                >View Details</a
+              >
             </div>
 
-            <p id="no_products_message" style="display: none;">
-                No products found. Try a different search.
+            <p id="no_products_message" style="display: none">
+              No products found. Try a different search.
             </p>
-            
-            </div>                         
+          </div>
         </section>
+      </div>
     </main>
 
-
     <!-- Footer end section -->
-    <footer class="product_listing_footer">
-    <div class="footer_brand">
-        <h2>Rentopedia .</h2>
-        <p>Short-term rentals made simple.</p>
-    </div>
+    <footer class="footer">
+      <!-- Brand section -->
+      <div class="brand">
+        <div class="brand-title">
+          <h1>Rentopedia</h1>
+        </div>
+        <p>Rent Smarter. Live Better.</p>
 
-    <div class="footer_support">
-        <h3>Help & Support</h3>
-        <a href="#">Contact Us</a>
-        <a href="#">FAQs</a>
-    </div>
+        <!-- Why Choose Us section -->
+        <div class="why">
+          <h2>Why Choose Us?</h2>
 
-    <div class="footer_policies">
-        <h3>Policies</h3>
-        <a href="#">Rental Terms</a>
-        <a href="#">Privacy Policy</a>
-    </div>
+          <div class="features">
+            <div class="feature">
+              <h3>Easy Browsing</h3>
+              <p>Find what you need<br />in seconds.</p>
+            </div>
 
+            <div class="feature">
+              <h3>Multiple Options</h3>
+              <p>Wide range of categories<br />and items.</p>
+            </div>
+
+            <div class="feature">
+              <h3>Transparent Pricing</h3>
+              <p>No hidden charges.</p>
+            </div>
+
+            <div class="feature">
+              <h3>Simple Interface</h3>
+              <p>Clean and user-friendly<br />design.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer navigation -->
+      <nav class="links">
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#faq">Help & FAQ</a>
+        <a href="#terms">Terms & Conditions</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+
+      <!-- Copyright -->
+      <p class="copyright">© 2026 Rentopedia. All rights reserved.</p>
     </footer>
-    
+
     <script src="../../static/js/product_listing.js"></script>
-</body>
+  </body>
 </html>
