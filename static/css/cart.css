@@ -10,11 +10,6 @@ body {
     font-family: Arial, sans-serif;
     background: #f5f8fc;
     color: black;
-}
-.color{
-    color:#1565c0
-}
-
 .header {
     display: flex;
     justify-content: space-between;
