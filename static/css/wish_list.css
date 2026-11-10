@@ -11,85 +11,100 @@ body {
   line-height: 1.6;
 }
 
-/* HEADER */
 .header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    box-shadow: 0 2px 5px #ddd;
 }
-
+.header h1 a {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: none;
+    color: #1670E8;
+    font-size: 32px;
+    font-weight: 700;
+}
 .search-form {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex: 1;
-  max-width: 400px;
-  padding: 3px;
-  background: #FFFFFF;
-  border: 1px solid #000000;
-  border-radius: 30px;
-}
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 400px;
+    height: 44px;
+    box-sizing: border-box;
 
+    padding: 4px;
+    background-color: #FFFFFF;
+    border: 1px solid #DCE3ED;
+    border-radius: 30px;
+}
 .search-form input {
-  min-width: 0;
-  flex: 1;
-  padding: 8px 12px;
-  border: none;
-  outline: none;
-  background: transparent;
+    flex: 1;
+    min-width: 0;
+    padding: 0 14px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #172B45;
 }
-
 .search-form button {
-  padding: 10px 18px;
-  color: #FFFFFF;
-  background: #1670E8;
-  border: none;
-  border-radius: 20px;
-  cursor: pointer;
-  font-weight: 600;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    background-color: #1670E8;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
-
-.header h1 {
-  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-  font-size: 50px;
-  color: #1670e8;
+.search-form button:hover {
+    background-color: #102D47;
 }
-
 .head_btn {
-  display: flex;
-  gap: 15px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
 }
-
-.cart {
-  background-color: rgb(254, 254, 254);
-  font-size: 30px;
-  border: 4px;
-  border-radius: 50px;
-  cursor: pointer;
+.wishlist,
+.cart,
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
 }
-
-.menu {
-  background-color: rgb(254, 254, 254);
-  font-size: 30px;
-  border: 4px;
-  border-radius: 50px;
-  cursor: pointer;
+.wishlist svg,
+.cart svg,
+.profile svg {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
 }
-
-.wishlist {
-  background-color: rgb(254, 254, 254);
-  font-size: 30px;
-  border: 4px;
-  border-radius: 50px;
-  cursor: pointer;
+.wishlist:hover,
+.cart:hover,
+.profile:hover {
+    background-color: #F1F5F9;
+    border-radius: 50%;
 }
 
 /* Main Wishlist Area */
 #wishlist {
-  max-width: 1200px;
+  /* max-width: 1200px; */
   margin: 0 auto;
-  padding: 40px 24px;
+  padding: 32px;
+  width: 100%;
 }
 
 /* Page Heading */
