@@ -77,7 +77,7 @@ nav a:hover,
 
 .cart-section h2,
 .summary h2 {
-    color: darkblue
+    color: darkblue;
     margin-bottom : 25px;
 }
 
@@ -213,7 +213,7 @@ hr {
 }
 
 .checkout {
-    margin-left: 1200px;
+    width: 1200%;
     padding: 15px;
     border: none;
     border-radius: 8px;
