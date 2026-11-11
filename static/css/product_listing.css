@@ -175,7 +175,7 @@ body {
 }
 .product_grid{
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px,1fr));
+    grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
     gap: 24px;
 }
 .product_card {
@@ -244,20 +244,18 @@ body {
 }
 
 
+/* FOOTER */
 .footer {
-    gap: 20px;
-    background: #17283a;
-    color: #fff;
-    padding: 36px 5.4% 55px;
-    position: relative;
-    min-height: 150px;
-    box-sizing: border-box;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    flex-wrap: wrap;
+  gap: 20px;
+  background:#17283a;
+  color: #fff;
+  padding: 36px 5.4% 55px;
+  display: grid;
+  position: relative;
+  min-height: 150px;
+  box-sizing: border-box;
 }
+
 .brand-title {
   display: flex;
   align-items: center;
@@ -266,8 +264,33 @@ body {
   font-weight: bold;
   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
-.brand {
-    width: 100%;
+
+/* Why choose us */
+
+.why h2{
+  padding-bottom: 30px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.feature {
+  text-align: center;
+  
+}
+
+
+.feature h3 {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: #65768a;
+  font-size: 12px;
+  line-height: 1.8;
 }
 .brand p {
   margin-top: 12px;
@@ -275,44 +298,12 @@ body {
   color: #fff;
 }
 
-.features {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 32px;
-    max-width: 950px;
-    margin-top: 20px;
-}
-
-.feature h3 {
-    font-size: 16px;
-    margin-bottom: 8px;
-}
-.feature p {
-    font-size: 13px;
-    line-height: 1.6;
-    color: #CBD5E1;
-}
-
-.feature p {
-    color: #CBD5E1;
-    font-size: 14px;
-    line-height: 1.6;
-}
-.why {
-    width: 100%;
-    margin-top: 24px;
-}
-.why h2 {
-    font-size: 20px;
-    margin-bottom: 20px;
-}
 .links {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 15px 28px;
   padding-top: 10px;
-  width: 100%;
 }
 
 .links a {
@@ -324,19 +315,19 @@ body {
 .links a:hover {
   color: #36b5ff;
 }
+
 .copyright {
-    position: absolute;
-    bottom: 12px;
-    left: 0;
-    width: 100%;
-    text-align: center;
-    font-size: 15px;
-    color: #fff;
-    border-top: 1px solid #33485D;
-    padding-top: 16px;
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
 }
 
 
+/* ----------- */
 .product_page_layout {
     display: grid;
     grid-template-columns: 240px minmax(0, 1fr);
