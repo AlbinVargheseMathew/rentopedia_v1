@@ -9,45 +9,93 @@
 body {
     font-family: Arial, sans-serif;
     background: #f5f8fc;
-    color:black;
-    
-}
-.color{
-    color:#1565c0
-}
-
-.navbar {
-    background:white;
-    padding: 20px 6%;
+    color: black;
+.header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 2px 10px #163b6510;
-    color:#1565c0;
+    padding: 16px 32px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    box-shadow: 0 2px 5px #ddd;
 }
-
-.logo {
-    font-size: 27px;
-    font-weight: bold;
+.header h1 a {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     text-decoration: none;
-    color:#1670e8
-}  
-
-
-nav {
+    color: #1670E8;
+    font-size: 32px;
+    font-weight: 700;
+}
+.search-form {
     display: flex;
-    gap: 25px;
-}
+    align-items: center;
+    gap: 8px;
+    width: 400px;
+    height: 44px;
+    box-sizing: border-box;
 
-nav a {
-    text-decoration: none;
-    color: #263548;
+    padding: 4px;
+    background-color: #FFFFFF;
+    border: 1px solid #DCE3ED;
+    border-radius: 30px;
+}
+.search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 14px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #172B45;
+}
+.search-form button {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    background-color: #1670E8;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 24px;
+    font-size: 14px;
     font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
-
-nav a:hover,
-.continue:hover {
-    color: #1670e8;
+.search-form button:hover {
+    background-color: #102D47;
+}
+.head_btn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.wishlist,
+.cart,
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+.wishlist svg,
+.cart svg,
+.profile svg {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.wishlist:hover,
+.cart:hover,
+.profile:hover {
+    background-color: #F1F5F9;
+    border-radius: 50%;
 }
 
 .head {
@@ -55,16 +103,25 @@ nav a:hover,
     padding: 45px 6%;
 }
 
-.banner h1 {
+.head h1 {
     color: darkblue;
     font-size: 36px;
     margin-bottom: 10px;
 }
 
-.banner p {
+.head p {
     color: #526a86;
 }
 
+.items {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+    gap: 25px;
+    max-width: 1250px;
+    margin: 35px auto;
+    padding: 0 20px;
+    align-items: start;
+}
 
 .mycart,
 .summary {
@@ -81,33 +138,35 @@ nav a:hover,
     margin-bottom : 25px;
 }
 
-.cart {
+.cart-item {
     display: flex;
     align-items: center;
     gap: 15px;
-    padding: 20px;
-    margin-left: 100px;
-    border-bottom: 1px solid #dce6f2
+    padding: 20px 0;
+    border-bottom: 1px solid #dce6f2;
 }
 
-.icon {
-    width: 75px;
-    height: 75px;
-    /* flex-shrink: 0; */
-    background: white;
-    border-radius: 10px;
-    display: grid;
-    place-items: center;
-    font-size: 35px;
+ .product-image {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #eaf3ff;
 }
 
-.details {
+.product-image img {
+    width: 50%;
+    height: 50%;
+    object-fit: contain;
+}
+
+.product-details {
     flex: 1;
     min-width: 0;
 }
 
 .product-details h3 {
-    color: darkblue;
+    color:darkblue;
     margin-bottom: 7px;
 }
 
@@ -118,7 +177,7 @@ nav a:hover,
 }
 
 .product-details .price {
-    color: blue;
+    color: #1670E8;
     font-weight: bold;
 }
 
@@ -134,39 +193,37 @@ nav a:hover,
     display: flex;
     align-items: center;
     gap: 10px;
-    margin-right: 100px;
 }
 
 .quantity button {
     width: 29px;
     height: 29px;
-    border: 1px solid #dce6f2;
-    background: lightblue;
-    color:blue;
+    border: 1px solid  #dce6f2;
+    background:#1670E8;
+    color: white;
     border-radius: 6px;
     cursor: pointer;
     font-size: 17px;
 }
 
 .quantity button:hover {
-    background: blue;
+    background:blue;
     color: white;
 }
 
 .remove {
     background: none;
     border: none;
-    color: #dc3545;
     cursor: pointer;
-    font-weight: 600;
-    margin-right: 200px;
+    color: rgb(240, 67, 67);
+    font-size: 15px;
 }
 
 .continue {
     display: inline-block;
     margin-top: 25px;
     text-decoration: none;
-    color:blue;
+    color: blue;
     font-weight: bold;
 }
 
@@ -194,17 +251,17 @@ nav a:hover,
 }
 
 .total strong {
-    color: blue;
+    color: #1670E8;
 }
 
 hr {
     border: none;
-    border-top: 1px solid  #dce6f2 ;
+    border-top: 1px solid #dce6f2;
 }
 
 .note {
-    background: lightblue;
-    color: #365779;
+    background: #1670E8;
+    color: #d5e1ed;
     padding: 13px;
     border-radius: 8px;
     font-size: 13px;
@@ -213,38 +270,87 @@ hr {
 }
 
 .checkout {
-    width: 1200%;
+    width: 100%;
     padding: 15px;
     border: none;
     border-radius: 8px;
-    background: #1565c0;
+    background:#1670E8;
     color: white;
     font-size: 16px;
     font-weight: bold;
-    cursor: pointer;
     transition: 0.2s;
 }
 
 .checkout:hover {
-    background: darkblue;
+    background: rgb(30, 30, 231);
     transform: translateY(-1px);
 }
 
-.checkout-message {
-    color: blue;
+#checkout-message {
+    color: #dce6f2;
     font-size: 14px;
     margin-top: 15px;
     line-height: 1.5;
 }
 
-footer {
-    background: darkblue;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    margin-top: 45px;
+/* .footer {
+  gap: 20px;
+  background:#17283a;
+  color: #fff;
+  padding: 36px 5.4% 55px;
+  display: grid;
+  position: relative;
+  min-height: 150px;
+  box-sizing: border-box;
 }
 
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+.brand p {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 28px;
+  padding-top: 10px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 17px;
+}
+
+.links a:hover {
+  color: #36b5ff;
+}
+
+.copyright {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
+} */
+
+[hidden] {
+    display: none !important;
+}
 
 @media (max-width: 900px) {
     .container {

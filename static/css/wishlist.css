@@ -1,0 +1,422 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fb;
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  max-width: 400px;
+  padding: 3px;
+  background: #FFFFFF;
+  border: 1px solid #000000;
+  border-radius: 30px;
+}
+
+.search-form input {
+  min-width: 0;
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.search-form button {
+  padding: 10px 18px;
+  color: #FFFFFF;
+  background: #1670E8;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.header h1 {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 50px;
+  color: #1670e8;
+}
+
+.head_btn {
+  display: flex;
+  gap: 15px;
+}
+
+.cart {
+  background-color: rgb(254, 254, 254);
+  font-size: 30px;
+  border: 4px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.menu {
+  background-color: rgb(254, 254, 254);
+  font-size: 30px;
+  border: 4px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.wishlist {
+  background-color: rgb(254, 254, 254);
+  font-size: 30px;
+  border: 4px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+/* Main Wishlist Area */
+#wishlist {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+/* Page Heading */
+.page-heading {
+  margin-bottom: 30px;
+}
+
+.page-heading h1 {
+  font-size: 32px;
+  margin-bottom: 6px;
+  color: #1f2937;
+}
+
+.page-heading p {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+/* Wishlist Container */
+.wishlist-container {
+  background-color: #ffffff;
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.wishlist-title {
+  margin-bottom: 24px;
+}
+
+.wishlist-title h2 {
+  font-size: 22px;
+  color: #1f2937;
+}
+
+/* Product Card Grid */
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Individual Product Card */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.09);
+}
+
+/* Product Image */
+.photo {
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  background-color: #f3f4f6;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .photo img {
+  transform: scale(1.04);
+}
+
+/* Product Details */
+.details {
+  padding: 18px;
+  flex: 1;
+}
+
+.details h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.location {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.price small {
+  font-size: 13px;
+
+  font-weight: normal;
+  color: #6b7280;
+}
+
+.available {
+  display: inline-block;
+  font-size: 12px;
+  color: #15803d;
+  background-color: #dcfce7;
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin-top: 4px;
+}
+
+/* Product Buttons */
+.actions {
+  display: flex;
+
+  gap: 10px;
+  padding: 0 18px 18px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 11px 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Remove Button */
+.remove-btn {
+  background-color: #ffffff;
+  color: #dc2626;
+  border: 1px solid #dc2626;
+}
+
+.remove-btn:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* Rent Now Button */
+.rent-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}
+
+.rent-btn:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+/* Empty Wishlist Message */
+.empty {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.empty h2 {
+  font-size: 24px;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.empty p {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.empty a {
+  display: inline-block;
+
+  text-decoration: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 11px 22px;
+  border-radius: 8px;
+}
+
+.empty a:hover {
+  background-color: #1d4ed8;
+}
+
+/* FOOTER */
+.footer {
+  gap: 20px;
+  background: #17283a;
+  color: #fff;
+  padding: 36px 5.4% 55px;
+  display: grid;
+  position: relative;
+  min-height: 150px;
+  box-sizing: border-box;
+}
+
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Why choose us */
+
+.why h2 {
+  padding-bottom: 30px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.feature {
+  text-align: center;
+}
+
+.feature h3 {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: #65768a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.brand p {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 28px;
+  padding-top: 10px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 17px;
+}
+
+.links a:hover {
+  color: #36b5ff;
+}
+
+.copyright {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
+}
+
+/* Tablet Layout */
+@media (max-width: 900px) {
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .navbar {
+    padding: 18px 4%;
+  }
+
+  nav {
+    gap: 18px;
+  }
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  #wishlist {
+    padding: 28px 14px;
+  }
+
+  .page-heading h1 {
+    font-size: 27px;
+  }
+
+  .wishlist-container {
+    padding: 16px;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .photo {
+    height: 220px;
+  }
+
+  .actions button {
+    padding: 12px 6px;
+    font-size: 13px;
+  }
+}
