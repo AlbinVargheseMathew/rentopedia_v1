@@ -1,0 +1,565 @@
+/* ---------- Rentopedia Wishlist : Black & White ---------- */
+:root {
+    --black: #111111;
+    --white: #ffffff;
+    --gray-100: #f5f5f5;
+    --gray-200: #e8e8e8;
+    --gray-400: #b5b5b5;
+    --gray-600: #6b6b6b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    background: var(--white);
+    color: var(--black);
+    font-size: 14px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ---------- Top bar ---------- */
+/* ---------- Header ---------- */
+/* Rentopedia – header (black & white theme) */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --soft: #f2f2f2;
+    --line: #dcdcdc;
+    --mute: #666;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Page basics (skip if your project already has these) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font);
+    background: var(--paper);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+svg {
+    display: block;
+}
+
+.icon {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+}
+
+.wrap {
+    width: min(1280px, 100% - 48px);
+    margin-inline: auto;
+}
+
+/* Header */
+.site-top {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 14px 0;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+}
+
+.search-form {
+    flex: 1;
+    max-width: 620px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px;
+    margin-inline: auto;
+    background: var(--soft);
+    border: 1px solid transparent;
+    border-radius: 999px;
+    transition: border-color .2s, background .2s;
+}
+
+.search-form:focus-within {
+    background: var(--paper);
+    border-color: var(--ink);
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 16px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 14px;
+    color: var(--ink);
+}
+
+.search-form input::placeholder {
+    color: var(--mute);
+}
+
+.search-btn {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--paper);
+    cursor: pointer;
+    transition: transform .2s;
+}
+
+.search-btn:hover {
+    transform: scale(1.06);
+}
+
+.search-btn .icon {
+    width: 18px;
+    height: 18px;
+}
+
+.head-btn {
+    display: flex;
+    gap: 6px;
+}
+
+.head-btn a {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    transition: background .2s, color .2s;
+}
+
+.head-btn a:hover {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+@media (max-width: 640px) {
+    .wrap {
+        width: calc(100% - 32px);
+    }
+
+    .header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .search-form {
+        order: 3;
+        flex-basis: 100%;
+        max-width: none;
+    }
+
+    .head-btn {
+        margin-left: auto;
+    }
+}
+
+
+/* ---------- Page title ---------- */
+.page-title {
+    background: var(--gray-100);
+    text-align: center;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.page-title h1 {
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: var(--gray-600);
+}
+
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.bulk-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px 18px;
+    border: 1px solid var(--black);
+    cursor: pointer;
+    transition: 0.2s;
+    display: inline-block;
+}
+
+.btn-dark {
+    background: var(--black);
+    color: var(--white);
+}
+
+.btn-dark:hover {
+    background: var(--white);
+    color: var(--black);
+}
+
+.btn-outline {
+    background: var(--white);
+    color: var(--black);
+}
+
+.btn-outline:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+.icon-btn {
+    width: 34px;
+    height: 34px;
+    background: var(--white);
+    border: 1px solid var(--black);
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.icon-btn:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+/* ---------- Table ---------- */
+.table-wrap {
+    overflow-x: auto;
+}
+
+.wishlist {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.wishlist thead th {
+    text-align: left;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 14px 10px;
+    border-bottom: 1px solid var(--gray-200);
+    color: var(--black);
+}
+
+.wishlist tbody td {
+    padding: 22px 10px;
+    border-bottom: 1px solid var(--gray-200);
+    vertical-align: middle;
+}
+
+.col-check {
+    width: 30px;
+}
+
+.col-action {
+    text-align: right !important;
+}
+
+input[type="checkbox"] {
+    accent-color: var(--black);
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
+
+/* Product cell */
+.product {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.product img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    border: 1px solid var(--gray-200);
+    background: var(--gray-100);
+}
+
+.product-name {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.product-sku {
+    font-size: 11px;
+    color: var(--gray-600);
+}
+
+/* Stepper */
+.stepper {
+    display: inline-flex;
+    border: 1px solid var(--gray-200);
+}
+
+.stepper button {
+    width: 28px;
+    height: 32px;
+    background: var(--white);
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.stepper button:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+.stepper span {
+    width: 36px;
+    text-align: center;
+    line-height: 32px;
+    font-size: 13px;
+}
+
+/* Price */
+.old-price {
+    text-decoration: line-through;
+    color: var(--gray-400);
+    margin-right: 6px;
+}
+
+.new-price {
+    font-weight: 700;
+}
+
+/* Stock */
+.in-stock::before {
+    content: "\2713  ";
+}
+
+.out-stock {
+    color: var(--gray-400);
+    text-decoration: line-through;
+}
+
+/* Action cell */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+.added-on {
+    text-align: right;
+    font-size: 10px;
+    color: var(--gray-600);
+    margin-top: 6px;
+}
+
+.btn[disabled] {
+    background: var(--gray-200);
+    border-color: var(--gray-200);
+    color: var(--gray-400);
+    cursor: not-allowed;
+}
+
+/* Empty state */
+.empty {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.empty p {
+    margin-bottom: 18px;
+    color: var(--gray-600);
+}
+
+.hidden {
+    display: none;
+}
+
+/* Toast */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translate(-50%, 80px);
+    background: var(--black);
+    color: var(--white);
+    padding: 12px 24px;
+    font-size: 13px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.toast.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 700px) {
+    .topbar {
+        padding: 12px 16px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav {
+        gap: 16px;
+    }
+}
+
+/* Rentopedia footer – black & white theme.
+   Self-contained: includes the variables and .wrap/.logo it depends on. */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+footer *,
+footer *::before,
+footer *::after {
+    box-sizing: border-box;
+}
+
+/* shared container (same as the rest of the site) */
+.wrap {
+    width: min(1280px, 100% - 48px);
+    margin-inline: auto;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    text-decoration: none;
+    color: inherit;
+}
+
+footer {
+    margin-top: 88px;
+    padding: 64px 0 28px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font);
+}
+
+.fgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr 1fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.fgrid h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 16px;
+}
+
+.fgrid ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.fgrid li {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.fgrid .logo {
+    font-size: 32px;
+    justify-self: center;
+    align-self: center;
+}
+
+.copy {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid #333;
+    font-size: 13px;
+    color: #888;
+}
+
+@media (max-width: 960px) {
+    .fgrid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fgrid .logo {
+        grid-column: 1 / -1;
+        order: -1;
+        justify-self: start;
+    }
+}
+
+@media (max-width: 640px) {
+    .wrap {
+        width: calc(100% - 32px);
+    }
+
+    .copy {
+        flex-direction: column;
+    }
+}
