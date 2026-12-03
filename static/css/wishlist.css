@@ -1,422 +1,565 @@
+/* ---------- Rentopedia Wishlist : Black & White ---------- */
+:root {
+    --black: #111111;
+    --white: #ffffff;
+    --gray-100: #f5f5f5;
+    --gray-200: #e8e8e8;
+    --gray-400: #b5b5b5;
+    --gray-600: #6b6b6b;
+}
+
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f5f7fb;
-  color: #222222;
-  line-height: 1.6;
+    font-family: "Roboto", Arial, sans-serif;
+    background: var(--white);
+    color: var(--black);
+    font-size: 14px;
 }
 
-/* HEADER */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ---------- Top bar ---------- */
+/* ---------- Header ---------- */
+/* Rentopedia – header (black & white theme) */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --soft: #f2f2f2;
+    --line: #dcdcdc;
+    --mute: #666;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Page basics (skip if your project already has these) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font);
+    background: var(--paper);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+svg {
+    display: block;
+}
+
+.icon {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+}
+
+.wrap {
+    width: min(1280px, 100% - 48px);
+    margin-inline: auto;
+}
+
+/* Header */
+.site-top {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+}
+
 .header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 14px 0;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
 }
 
 .search-form {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex: 1;
-  max-width: 400px;
-  padding: 3px;
-  background: #FFFFFF;
-  border: 1px solid #000000;
-  border-radius: 30px;
+    flex: 1;
+    max-width: 620px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px;
+    margin-inline: auto;
+    background: var(--soft);
+    border: 1px solid transparent;
+    border-radius: 999px;
+    transition: border-color .2s, background .2s;
+}
+
+.search-form:focus-within {
+    background: var(--paper);
+    border-color: var(--ink);
 }
 
 .search-form input {
-  min-width: 0;
-  flex: 1;
-  padding: 8px 12px;
-  border: none;
-  outline: none;
-  background: transparent;
+    flex: 1;
+    min-width: 0;
+    padding: 0 16px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 14px;
+    color: var(--ink);
 }
 
-.search-form button {
-  padding: 10px 18px;
-  color: #FFFFFF;
-  background: #1670E8;
-  border: none;
-  border-radius: 20px;
-  cursor: pointer;
-  font-weight: 600;
+.search-form input::placeholder {
+    color: var(--mute);
 }
 
-.header h1 {
-  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-  font-size: 50px;
-  color: #1670e8;
+.search-btn {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--paper);
+    cursor: pointer;
+    transition: transform .2s;
 }
 
-.head_btn {
-  display: flex;
-  gap: 15px;
+.search-btn:hover {
+    transform: scale(1.06);
 }
 
-.cart {
-  background-color: rgb(254, 254, 254);
-  font-size: 30px;
-  border: 4px;
-  border-radius: 50px;
-  cursor: pointer;
+.search-btn .icon {
+    width: 18px;
+    height: 18px;
 }
 
-.menu {
-  background-color: rgb(254, 254, 254);
-  font-size: 30px;
-  border: 4px;
-  border-radius: 50px;
-  cursor: pointer;
+.head-btn {
+    display: flex;
+    gap: 6px;
+}
+
+.head-btn a {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    transition: background .2s, color .2s;
+}
+
+.head-btn a:hover {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+@media (max-width: 640px) {
+    .wrap {
+        width: calc(100% - 32px);
+    }
+
+    .header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .search-form {
+        order: 3;
+        flex-basis: 100%;
+        max-width: none;
+    }
+
+    .head-btn {
+        margin-left: auto;
+    }
+}
+
+
+/* ---------- Page title ---------- */
+.page-title {
+    background: var(--gray-100);
+    text-align: center;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.page-title h1 {
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: var(--gray-600);
+}
+
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.bulk-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px 18px;
+    border: 1px solid var(--black);
+    cursor: pointer;
+    transition: 0.2s;
+    display: inline-block;
+}
+
+.btn-dark {
+    background: var(--black);
+    color: var(--white);
+}
+
+.btn-dark:hover {
+    background: var(--white);
+    color: var(--black);
+}
+
+.btn-outline {
+    background: var(--white);
+    color: var(--black);
+}
+
+.btn-outline:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+.icon-btn {
+    width: 34px;
+    height: 34px;
+    background: var(--white);
+    border: 1px solid var(--black);
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.icon-btn:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+/* ---------- Table ---------- */
+.table-wrap {
+    overflow-x: auto;
 }
 
 .wishlist {
-  background-color: rgb(254, 254, 254);
-  font-size: 30px;
-  border: 4px;
-  border-radius: 50px;
-  cursor: pointer;
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
 }
 
-/* Main Wishlist Area */
-#wishlist {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 40px 24px;
+.wishlist thead th {
+    text-align: left;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 14px 10px;
+    border-bottom: 1px solid var(--gray-200);
+    color: var(--black);
 }
 
-/* Page Heading */
-.page-heading {
-  margin-bottom: 30px;
+.wishlist tbody td {
+    padding: 22px 10px;
+    border-bottom: 1px solid var(--gray-200);
+    vertical-align: middle;
 }
 
-.page-heading h1 {
-  font-size: 32px;
-  margin-bottom: 6px;
-  color: #1f2937;
+.col-check {
+    width: 30px;
 }
 
-.page-heading p {
-  color: #6b7280;
-  font-size: 16px;
+.col-action {
+    text-align: right !important;
 }
 
-/* Wishlist Container */
-.wishlist-container {
-  background-color: #ffffff;
-  padding: 50px;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+input[type="checkbox"] {
+    accent-color: var(--black);
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
 }
 
-.wishlist-title {
-  margin-bottom: 24px;
+/* Product cell */
+.product {
+    display: flex;
+    align-items: center;
+    gap: 16px;
 }
 
-.wishlist-title h2 {
-  font-size: 22px;
-  color: #1f2937;
+.product img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    border: 1px solid var(--gray-200);
+    background: var(--gray-100);
 }
 
-/* Product Card Grid */
-.products {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+.product-name {
+    font-size: 14px;
+    margin-bottom: 6px;
 }
 
-/* Individual Product Card */
-.card {
-  background-color: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-radius: 14px;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+.product-sku {
+    font-size: 11px;
+    color: var(--gray-600);
 }
 
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.09);
+/* Stepper */
+.stepper {
+    display: inline-flex;
+    border: 1px solid var(--gray-200);
 }
 
-/* Product Image */
-.photo {
-  width: 100%;
-  height: 210px;
-  overflow: hidden;
-  background-color: #f3f4f6;
+.stepper button {
+    width: 28px;
+    height: 32px;
+    background: var(--white);
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
 }
 
-.photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.3s ease;
+.stepper button:hover {
+    background: var(--black);
+    color: var(--white);
 }
 
-.card:hover .photo img {
-  transform: scale(1.04);
+.stepper span {
+    width: 36px;
+    text-align: center;
+    line-height: 32px;
+    font-size: 13px;
 }
 
-/* Product Details */
-.details {
-  padding: 18px;
-  flex: 1;
+/* Price */
+.old-price {
+    text-decoration: line-through;
+    color: var(--gray-400);
+    margin-right: 6px;
 }
 
-.details h3 {
-  font-size: 19px;
-  margin-bottom: 8px;
-  color: #1f2937;
+.new-price {
+    font-weight: 700;
 }
 
-.location {
-  font-size: 14px;
-  color: #6b7280;
-  margin-bottom: 12px;
+/* Stock */
+.in-stock::before {
+    content: "\2713  ";
 }
 
-.price {
-  font-size: 22px;
-  font-weight: bold;
-  color: #2563eb;
-  margin-bottom: 8px;
+.out-stock {
+    color: var(--gray-400);
+    text-decoration: line-through;
 }
 
-.price small {
-  font-size: 13px;
-
-  font-weight: normal;
-  color: #6b7280;
-}
-
-.available {
-  display: inline-block;
-  font-size: 12px;
-  color: #15803d;
-  background-color: #dcfce7;
-  padding: 5px 10px;
-  border-radius: 20px;
-  margin-top: 4px;
-}
-
-/* Product Buttons */
+/* Action cell */
 .actions {
-  display: flex;
-
-  gap: 10px;
-  padding: 0 18px 18px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
 }
 
-.actions button {
-  flex: 1;
-  padding: 11px 8px;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: background-color 0.3s ease,
-    color 0.3s ease,
-    border-color 0.3s ease;
+.added-on {
+    text-align: right;
+    font-size: 10px;
+    color: var(--gray-600);
+    margin-top: 6px;
 }
 
-/* Remove Button */
-.remove-btn {
-  background-color: #ffffff;
-  color: #dc2626;
-  border: 1px solid #dc2626;
+.btn[disabled] {
+    background: var(--gray-200);
+    border-color: var(--gray-200);
+    color: var(--gray-400);
+    cursor: not-allowed;
 }
 
-.remove-btn:hover {
-  background-color: #dc2626;
-  color: #ffffff;
-}
-
-/* Rent Now Button */
-.rent-btn {
-  background-color: #2563eb;
-  color: #ffffff;
-  border: 1px solid #2563eb;
-}
-
-.rent-btn:hover {
-  background-color: #1d4ed8;
-  border-color: #1d4ed8;
-}
-
-/* Empty Wishlist Message */
+/* Empty state */
 .empty {
-  text-align: center;
-  padding: 50px 20px;
-}
-
-.empty h2 {
-  font-size: 24px;
-  color: #1f2937;
-  margin-bottom: 10px;
+    text-align: center;
+    padding: 60px 0;
 }
 
 .empty p {
-  color: #6b7280;
-  margin-bottom: 20px;
+    margin-bottom: 18px;
+    color: var(--gray-600);
 }
 
-.empty a {
-  display: inline-block;
-
-  text-decoration: none;
-  background-color: #2563eb;
-  color: #ffffff;
-  padding: 11px 22px;
-  border-radius: 8px;
+.hidden {
+    display: none;
 }
 
-.empty a:hover {
-  background-color: #1d4ed8;
+/* Toast */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translate(-50%, 80px);
+    background: var(--black);
+    color: var(--white);
+    padding: 12px 24px;
+    font-size: 13px;
+    opacity: 0;
+    transition: 0.3s;
 }
 
-/* FOOTER */
-.footer {
-  gap: 20px;
-  background: #17283a;
-  color: #fff;
-  padding: 36px 5.4% 55px;
-  display: grid;
-  position: relative;
-  min-height: 150px;
-  box-sizing: border-box;
+.toast.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
 }
 
-.brand-title {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 22px;
-  font-weight: bold;
-  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+/* ---------- Responsive ---------- */
+@media (max-width: 700px) {
+    .topbar {
+        padding: 12px 16px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav {
+        gap: 16px;
+    }
 }
 
-/* Why choose us */
+/* Rentopedia footer – black & white theme.
+   Self-contained: includes the variables and .wrap/.logo it depends on. */
 
-.why h2 {
-  padding-bottom: 30px;
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
 }
 
-.features {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+footer *,
+footer *::before,
+footer *::after {
+    box-sizing: border-box;
 }
 
-.feature {
-  text-align: center;
+/* shared container (same as the rest of the site) */
+.wrap {
+    width: min(1280px, 100% - 48px);
+    margin-inline: auto;
 }
 
-.feature h3 {
-  font-size: 12px;
-  margin-bottom: 8px;
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    text-decoration: none;
+    color: inherit;
 }
 
-.feature p {
-  color: #65768a;
-  font-size: 12px;
-  line-height: 1.8;
+footer {
+    margin-top: 88px;
+    padding: 64px 0 28px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font);
 }
 
-.brand p {
-  margin-top: 12px;
-  font-size: 13px;
-  color: #fff;
+.fgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr 1fr 1fr;
+    gap: 32px;
+    align-items: start;
 }
 
-.links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 15px 28px;
-  padding-top: 10px;
+.fgrid h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 16px;
 }
 
-.links a {
-  text-decoration: none;
-  color: #fff;
-  font-size: 17px;
+.fgrid ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-.links a:hover {
-  color: #36b5ff;
+.fgrid li {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 10px;
 }
 
-.copyright {
-  position: absolute;
-  bottom: 18px;
-  left: 0;
-  width: 100%;
-  text-align: center;
-  font-size: 15px;
-  color: #fff;
+.fgrid .logo {
+    font-size: 32px;
+    justify-self: center;
+    align-self: center;
 }
 
-/* Tablet Layout */
-@media (max-width: 900px) {
-  .products {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .navbar {
-    padding: 18px 4%;
-  }
-
-  nav {
-    gap: 18px;
-  }
-}
-
-/* Mobile Layout */
-@media (max-width: 600px) {
-  .navbar {
-    flex-direction: column;
-    gap: 14px;
-  }
-
-  nav {
+.copy {
+    display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 16px;
-  }
-
-  #wishlist {
-    padding: 28px 14px;
-  }
-
-  .page-heading h1 {
-    font-size: 27px;
-  }
-
-  .wishlist-container {
-    padding: 16px;
-  }
-
-  .products {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .photo {
-    height: 220px;
-  }
-
-  .actions button {
-    padding: 12px 6px;
+    gap: 12px;
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid #333;
     font-size: 13px;
-  }
+    color: #888;
+}
+
+@media (max-width: 960px) {
+    .fgrid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fgrid .logo {
+        grid-column: 1 / -1;
+        order: -1;
+        justify-self: start;
+    }
+}
+
+@media (max-width: 640px) {
+    .wrap {
+        width: calc(100% - 32px);
+    }
+
+    .copy {
+        flex-direction: column;
+    }
 }
