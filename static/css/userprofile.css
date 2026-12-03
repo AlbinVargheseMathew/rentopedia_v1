@@ -1,0 +1,1054 @@
+/* ==========================================
+   RENTOPEDIA USER PROFILE
+   Black & White Minimal Theme
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #080808;
+    --dark: #171717;
+    --white: #ffffff;
+    --background: #f7f7f7;
+    --light-grey: #f0f0f0;
+    --border: #dddddd;
+    --text: #111111;
+    --muted: #777777;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar {
+    height: 90px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #000000;
+}
+
+.logo-icon {
+    width: 45px;
+    height: 45px;
+    stroke: #000000;
+    stroke-width: 2.5;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.logo span {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #111111;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.55;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-icon {
+    width: 23px;
+    height: 23px;
+    color: #111111;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.active-icon {
+    background: #eeeeee;
+    border-radius: 50%;
+}
+
+/* ==========================================
+   BREADCRUMB
+========================================== */
+
+.breadcrumb {
+    max-width: 1250px;
+    margin: 35px auto 20px;
+    padding: 0 30px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 13px;
+    color: #888888;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #111111;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   ACCOUNT LAYOUT
+========================================== */
+
+.account-container {
+    max-width: 1250px;
+    margin: 0 auto 90px;
+    padding: 0 30px;
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+/* ==========================================
+   ACCOUNT SIDEBAR
+========================================== */
+
+.account-sidebar h1 {
+    font-size: 34px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    letter-spacing: -1px;
+}
+
+.account-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.account-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 16px;
+    border-radius: 14px;
+    color: #333333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.account-link span {
+    color: #888888;
+    font-size: 11px;
+}
+
+.account-link:hover {
+    background: #eeeeee;
+}
+
+.account-link.active {
+    background: #eeeeee;
+    color: #000000;
+    font-weight: 600;
+}
+
+.account-link.active span {
+    color: #111111;
+}
+
+.logout-button {
+    margin-top: 40px;
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid #111111;
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #111111;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.logout-button:hover {
+    background: #080808;
+    color: #ffffff;
+}
+
+.logout-button span {
+    font-size: 18px;
+}
+
+/* ==========================================
+   PROFILE CARD
+========================================== */
+
+.profile-content {
+    min-width: 0;
+}
+
+.profile-card {
+    background: #ffffff;
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.04);
+    border: 1px solid #eeeeee;
+}
+
+.profile-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.profile-card-header h2 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.profile-card-header p {
+    font-size: 13px;
+    color: #777777;
+}
+
+.profile-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #777777;
+    padding: 9px 12px;
+    background: #f3f3f3;
+    border-radius: 20px;
+}
+
+/* ==========================================
+   PROFILE IMAGE
+========================================== */
+
+.profile-photo-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.photo-wrapper {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.photo-wrapper img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #eeeeee;
+}
+
+.photo-edit {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 30px;
+    height: 30px;
+    background: #080808;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+}
+
+.photo-info h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.photo-info p {
+    font-size: 12px;
+    color: #777777;
+    margin-bottom: 15px;
+}
+
+.photo-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.upload-button {
+    padding: 11px 18px;
+    border: 1px solid #111111;
+    border-radius: 30px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-button:hover {
+    background: #080808;
+    color: #ffffff;
+}
+
+.delete-button {
+    border: none;
+    background: #eeeeee;
+    padding: 11px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 12px;
+    color: #111111;
+    transition: 0.3s;
+}
+
+.delete-button:hover {
+    background: #111111;
+    color: #ffffff;
+}
+
+/* ==========================================
+   PROFILE FORM
+========================================== */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #444444;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 49px;
+    padding: 0 17px;
+    border: 1px solid #bcbcbc;
+    border-radius: 35px;
+    outline: none;
+    background: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: #111111;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #080808;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+}
+
+.form-group input::placeholder {
+    color: #999999;
+}
+
+.form-group select {
+    appearance: none;
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 18px center;
+    cursor: pointer;
+}
+
+/* Password field */
+
+.password-field {
+    position: relative;
+}
+
+.password-field input {
+    padding-right: 65px;
+}
+
+.password-field button {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    font-size: 11px;
+    color: #555555;
+    cursor: pointer;
+}
+
+/* ==========================================
+   SAVE BUTTON
+========================================== */
+
+.form-footer {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.save-message {
+    font-size: 12px;
+}
+
+.save-button {
+    width: 230px;
+    height: 48px;
+    border: none;
+    background: #080808;
+    color: #ffffff;
+    border-radius: 35px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.save-button span {
+    font-size: 18px;
+}
+
+.save-button:hover {
+    background: #333333;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer {
+    background: #eeeeee;
+    padding: 55px 7% 25px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 70px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.footer-brand {
+    max-width: 400px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.footer-logo svg {
+    width: 42px;
+    height: 42px;
+    stroke: #080808;
+    fill: none;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.footer-logo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+}
+
+.footer-tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.footer-brand > p:not(.footer-tagline) {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #666666;
+}
+
+.footer-contact {
+    margin-top: 25px;
+}
+
+.footer-contact p {
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #555555;
+}
+
+/* Newsletter */
+
+.footer-newsletter h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-newsletter > p {
+    font-size: 13px;
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.newsletter-form {
+    display: flex;
+    height: 48px;
+    border: 1px solid #aaaaaa;
+    border-radius: 35px;
+    background: #ffffff;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 0 18px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    background: transparent;
+}
+
+.newsletter-form button {
+    width: 55px;
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+    background: #080808;
+    color: #ffffff;
+}
+
+.newsletter-message {
+    font-size: 12px;
+    color: #111111;
+}
+
+/* Footer links */
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.footer-links div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h4 {
+    color: #666666;
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.footer-links a {
+    color: #111111;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer bottom */
+
+.footer-bottom {
+    max-width: 1250px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #d5d5d5;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 11px;
+    color: #777777;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .account-container {
+        grid-template-columns: 230px 1fr;
+        gap: 25px;
+    }
+
+    .profile-card {
+        padding: 25px;
+    }
+
+    .footer-top {
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .navbar {
+        height: 75px;
+    }
+
+    .logo span {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .breadcrumb {
+        margin-top: 25px;
+    }
+
+    .account-container {
+        grid-template-columns: 1fr;
+        margin-bottom: 50px;
+    }
+
+    .account-sidebar h1 {
+        font-size: 29px;
+        margin-bottom: 20px;
+    }
+
+    .account-menu {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .account-link {
+        font-size: 12px;
+        padding: 12px;
+    }
+
+    .logout-button {
+        margin-top: 20px;
+        max-width: 250px;
+    }
+
+    .profile-card-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 0 18px;
+    }
+
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .logo span {
+        font-size: 19px;
+    }
+
+    .nav-actions {
+        gap: 15px;
+    }
+
+    .nav-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .breadcrumb {
+        padding: 0 18px;
+    }
+
+    .account-container {
+        padding: 0 18px;
+    }
+
+    .profile-card {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .profile-photo-section {
+        gap: 15px;
+    }
+
+    .photo-wrapper {
+        width: 75px;
+        height: 75px;
+    }
+
+    .photo-buttons {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .upload-button,
+    .delete-button {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .form-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .save-button {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .footer-links a {
+        font-size: 10px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+/* ---------- Header ---------- */
+/* Rentopedia – header (black & white theme) */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --soft: #f2f2f2;
+    --line: #dcdcdc;
+    --mute: #666;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Page basics (skip if your project already has these) */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font); background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+svg { display: block; }
+.icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.wrap { width: min(1280px, 100% - 48px); margin-inline: auto; }
+
+/* Header */
+.site-top { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+.header { display: flex; align-items: center; gap: 32px; padding: 14px 0; }
+.logo { font-size: 30px; font-weight: 800; letter-spacing: -0.05em; }
+
+.search-form {
+    flex: 1; max-width: 620px; height: 46px;
+    display: flex; align-items: center; gap: 8px;
+    padding: 4px; margin-inline: auto;
+    background: var(--soft); border: 1px solid transparent; border-radius: 999px;
+    transition: border-color .2s, background .2s;
+}
+.search-form:focus-within { background: var(--paper); border-color: var(--ink); }
+.search-form input { flex: 1; min-width: 0; padding: 0 16px; border: 0; outline: 0; background: transparent; font: inherit; font-size: 14px; color: var(--ink); }
+.search-form input::placeholder { color: var(--mute); }
+.search-btn { width: 38px; height: 38px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--ink); color: var(--paper); cursor: pointer; transition: transform .2s; }
+.search-btn:hover { transform: scale(1.06); }
+.search-btn .icon { width: 18px; height: 18px; }
+
+.head-btn { display: flex; gap: 6px; }
+.head-btn a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; transition: background .2s, color .2s; }
+.head-btn a:hover { background: var(--ink); color: var(--paper); }
+
+@media (max-width: 640px) {
+    .wrap { width: calc(100% - 32px); }
+    .header { flex-wrap: wrap; gap: 12px; }
+    .search-form { order: 3; flex-basis: 100%; max-width: none; }
+    .head-btn { margin-left: auto; }
+}
+/* Rentopedia footer – black & white theme.
+   Self-contained: includes the variables and .wrap/.logo it depends on. */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+footer *, footer *::before, footer *::after { box-sizing: border-box; }
+
+/* shared container (same as the rest of the site) */
+.wrap { width: min(1280px, 100% - 48px); margin-inline: auto; }
+.logo { font-size: 30px; font-weight: 800; letter-spacing: -0.05em; text-decoration: none; color: inherit; }
+
+footer {
+    margin-top: 88px;
+    padding: 64px 0 28px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font);
+}
+.fgrid { display: grid; grid-template-columns: 1fr 1fr 1.2fr 1fr 1fr; gap: 32px; align-items: start; }
+.fgrid h4 { font-size: 16px; font-weight: 700; margin: 0 0 16px; }
+.fgrid ul { list-style: none; margin: 0; padding: 0; }
+.fgrid li { font-size: 14px; color: #aaa; margin-bottom: 10px; }
+.fgrid .logo { font-size: 32px; justify-self: center; align-self: center; }
+.copy {
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 12px;
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid #333; font-size: 13px; color: #888;
+}
+
+@media (max-width: 960px) {
+    .fgrid { grid-template-columns: 1fr 1fr; }
+    .fgrid .logo { grid-column: 1 / -1; order: -1; justify-self: start; }
+}
+@media (max-width: 640px) {
+    .wrap { width: calc(100% - 32px); }
+    .copy { flex-direction: column; }
+}
+/* =========================
+   SIDEBAR
+========================= */
+
+
+
+.sidebar {
+    width: 285px;
+    min-width: 250px;
+    padding: 16px 25px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+
+    background: rgba(255, 255, 255, 0.94);
+    border-right: 1px solid #e8e8e8;
+
+    position: sticky;              /* NEW: keeps it in place */
+    top: 75px;                     /* NEW: just below your sticky header */
+    height: calc(100vh - 75px);
+    overflow-y: auto;              /* CHANGED: was hidden, so nothing gets cut off on small screens */
+
+    align-self: flex-start;
+    z-index: 2;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 5px 8px 30px;
+}
+
+.brand-icon {
+    width: 43px;
+    height: 43px;
+    color: #000;
+}
+
+.brand-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.brand h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #080808;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: #dddddd;
+    margin-bottom: 28px;
+}
+
+/* Sidebar navigation */
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+
+
+
+.menu-item {
+    text-decoration: none;
+    color: #171717;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 11px 18px;
+    border-radius: 18px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+
+
+
+.menu-icon {
+    width: 28px;
+    font-size: 25px;
+    text-align: center;
+    line-height: 1;
+}
+
+.menu-item:hover {
+    background: #eeeeee;
+    transform: translateX(3px);
+}
+
+.menu-item.active {
+    background: #080808;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.logout {
+    margin-top: 10px;
+}
+
+
+.sidebar-promo {
+    margin-top: auto;
+    min-height: 150px;
+    padding: 20px 22px;
+    border-radius: 25px;
+    color: #ffffff;
+    background: linear-gradient(145deg, #111111, #050505);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #333333;
+}
+
+
+.promo-circle {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    right: -100px;
+    top: -80px;
+    border: 1px solid #555555;
+    border-radius: 50%;
+}
+
+.sidebar-promo h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.sidebar-promo p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #cccccc;
+    position: relative;
+}

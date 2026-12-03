@@ -1,0 +1,394 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    color: #172554;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+/* 
+/* Navbar */
+/* .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #142b52;
+}
+
+.logo span {
+    color: #14b8a6;
+}
+
+.nav-home {
+    text-decoration: none;
+    color: #142b52;
+    font-weight: 600;
+} */
+
+/* Main section */
+.error-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.error-illustration {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.error-number {
+    font-size: 140px;
+    font-weight: 800;
+    color: #111111;
+    letter-spacing: 8px;
+}
+
+.search-icon {
+    position: absolute;
+    font-size: 65px;
+    right: -20px;
+    bottom: 10px;
+    transform: rotate(-15deg);
+} */
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #0f0f10;
+}
+
+.description {
+    max-width: 480px;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.error-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    padding: 13px 25px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #151616;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #686767;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 2px solid #101010;
+    color: #707171;
+}
+
+.secondary-btn:hover {
+    background: #0d0e0d;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Support */
+.help-section {
+    margin-top: 40px;
+    line-height: 2;
+    color: #64748b;
+}
+
+.help-section a {
+    color: #101010;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+   
+  background:#17283a;
+  color: #fff;
+  padding: 36px 5.4% 55px;
+  display: grid;
+  position: relative;
+  min-height: 150px;
+  border-radius: 0 0 18px 18px;
+}
+
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+.brand p {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 28px;
+  padding-top: 10px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 17px;
+}
+
+.links a:hover {
+  color: #282929;
+}
+
+.copyright {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
+}
+
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .error-number {
+        font-size: 95px;
+    }
+
+    .search-icon {
+        font-size: 45px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .error-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    box-shadow: 0 2px 5px #ddd;
+}
+.header h1 a {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: none;
+    color: #1670E8;
+    font-size: 32px;
+    font-weight: 700;
+}
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 400px;
+    height: 44px;
+    box-sizing: border-box;
+
+    padding: 4px;
+    background-color: #FFFFFF;
+    border: 1px solid #DCE3ED;
+    border-radius: 30px;
+}
+.search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 14px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #172B45;
+}
+.search-form button {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    background-color: #171818;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.search-form button:hover {
+    background-color: #102D47;
+}
+.head_btn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.wishlist,
+.cart,
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+.wishlist svg,
+.cart svg,
+.profile svg {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.wishlist:hover,
+.cart:hover,
+.profile:hover {
+    background-color: #F1F5F9;
+    border-radius: 50%;
+}
+/* ---------- Header ---------- */
+/* Rentopedia – header (black & white theme) */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --soft: #f2f2f2;
+    --line: #dcdcdc;
+    --mute: #666;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Page basics (skip if your project already has these) */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font); background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+svg { display: block; }
+.icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.wrap { width: min(1280px, 100% - 48px); margin-inline: auto; }
+
+/* Header */
+.site-top { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+.header { display: flex; align-items: center; gap: 32px; padding: 14px 0; }
+.logo { font-size: 30px; font-weight: 800; letter-spacing: -0.05em; }
+
+.search-form {
+    flex: 1; max-width: 620px; height: 46px;
+    display: flex; align-items: center; gap: 8px;
+    padding: 4px; margin-inline: auto;
+    background: var(--soft); border: 1px solid transparent; border-radius: 999px;
+    transition: border-color .2s, background .2s;
+}
+.search-form:focus-within { background: var(--paper); border-color: var(--ink); }
+.search-form input { flex: 1; min-width: 0; padding: 0 16px; border: 0; outline: 0; background: transparent; font: inherit; font-size: 14px; color: var(--ink); }
+.search-form input::placeholder { color: var(--mute); }
+.search-btn { width: 38px; height: 38px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--ink); color: var(--paper); cursor: pointer; transition: transform .2s; }
+.search-btn:hover { transform: scale(1.06); }
+.search-btn .icon { width: 18px; height: 18px; }
+
+.head-btn { display: flex; gap: 6px; }
+.head-btn a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; transition: background .2s, color .2s; }
+.head-btn a:hover { background: var(--ink); color: var(--paper); }
+
+@media (max-width: 640px) {
+    .wrap { width: calc(100% - 32px); }
+    .header { flex-wrap: wrap; gap: 12px; }
+    .search-form { order: 3; flex-basis: 100%; max-width: none; }
+    .head-btn { margin-left: auto; }
+}
+/* Rentopedia footer – black & white theme.
+   Self-contained: includes the variables and .wrap/.logo it depends on. */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+footer *, footer *::before, footer *::after { box-sizing: border-box; }
+
+/* shared container (same as the rest of the site) */
+.wrap { width: min(1280px, 100% - 48px); margin-inline: auto; }
+.logo { font-size: 30px; font-weight: 800; letter-spacing: -0.05em; text-decoration: none; color: inherit; }
+
+footer {
+    margin-top: 88px;
+    padding: 64px 0 28px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font);
+}
+.fgrid { display: grid; grid-template-columns: 1fr 1fr 1.2fr 1fr 1fr; gap: 32px; align-items: start; }
+.fgrid h4 { font-size: 16px; font-weight: 700; margin: 0 0 16px; }
+.fgrid ul { list-style: none; margin: 0; padding: 0; }
+.fgrid li { font-size: 14px; color: #aaa; margin-bottom: 10px; }
+.fgrid .logo { font-size: 32px; justify-self: center; align-self: center; }
+.copy {
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 12px;
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid #333; font-size: 13px; color: #888;
+}
+
+@media (max-width: 960px) {
+    .fgrid { grid-template-columns: 1fr 1fr; }
+    .fgrid .logo { grid-column: 1 / -1; order: -1; justify-self: start; }
+}
+@media (max-width: 640px) {
+    .wrap { width: calc(100% - 32px); }
+    .copy { flex-direction: column; }
+}

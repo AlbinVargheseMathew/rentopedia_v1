@@ -1,0 +1,1089 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    /* Makes element sizing easier to control */
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    background-color: #F7F9FC;
+    color: #172B45;
+    line-height: 1.6;
+}
+
+/*========Header Section======== */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    box-shadow: 0 2px 5px #ddd;
+}
+.header h1 a {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: none;
+    color: #1670E8;
+    font-size: 32px;
+    font-weight: 700;
+}
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 400px;
+    height: 44px;
+    box-sizing: border-box;
+
+    padding: 4px;
+    background-color: #FFFFFF;
+    border: 1px solid #DCE3ED;
+    border-radius: 30px;
+}
+.search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 14px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #172B45;
+}
+.search-form button {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    background-color: #1670E8;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.search-form button:hover {
+    background-color: #102D47;
+}
+.head_btn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.wishlist,
+.cart,
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+.wishlist img,
+.cart img,
+.profile img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.wishlist:hover,
+.cart:hover,
+.profile:hover {
+    background-color: #F1F5F9;
+    border-radius: 50%;
+}
+
+
+/* +++++ Main section +++++ */
+.order_details_main {
+    /* max-width: 1200px; */
+    /* margin: 0; */
+    /* max-width: none; */
+    padding: 32px;
+}
+.page_heading {
+    margin-bottom: 24px;
+} 
+.page_heading p:first-child {
+    color: #1670E8;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.page_heading h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+.page_heading p:last-child {
+    color: #64748B;
+    font-size: 15px;
+}
+
+.order_info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); */
+    gap: 16px;
+
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+.order_info p {
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+.order_info h2,
+.order_info strong {
+    color: #102D47;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.booking_progress {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+.booking_progress h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+.timeline_item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    position: relative;
+    margin-bottom: 0;
+}
+.timeline_item span {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #E8F1FF;
+    color: #1670E8;
+    font-size: 14px;
+    font-weight: 600;
+
+    position: relative;
+    z-index: 1;
+}
+.timeline_item span.completed {
+    background-color: #1670E8;
+    color: #FFFFFF;
+}
+.timeline_item h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #102D47;
+}
+.timeline_item p {
+    font-size: 12px;
+    color: #64748B;
+}
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 16px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background-color: #D8E1ED;
+    z-index: 0;
+}
+
+
+/* -+-+ Details grid +-+- */
+.details_grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    margin-top: 24px;
+}
+.product_card {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+.product_card h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.product_content {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+.product_image {
+    width: 240px;
+    height: 280px;
+    padding: 8px;
+    background-color: #F7F9FC;
+    border-radius: 12px;
+}
+.product_image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    /* border-radius: 8px; */
+}
+
+.product_info {
+    /* background-color: lightblue; */
+    flex: 1;
+}
+.product_info p:first-child {
+    display: inline-block;
+    color: #1670E8;
+    background-color: #E8F1FF;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.product_info h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #102D47;
+    margin-bottom: 14px;
+}
+.product_info p {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #64748B;
+}
+.product_info .rental_price {
+    color: #1670E8;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.rental_schedule {
+    display: block;
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+.rental_schedule h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.schedule_details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+
+.pickup_info {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+.pickup_info h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+.pickup_info h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+.pickup_info h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.pickup_info p {
+    font-size: 14px;
+    color: #64748B;
+    margin-bottom: 8px;
+}
+.pickup_details,
+.return_details {
+    background-color: #F7F9FC;
+    padding: 16px;
+    border-radius: 8px;
+}
+.pickup_details h3,
+.return_details h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.pickup_details p,
+.return_details p {
+    color: #64748B;
+    font-size: 14px;
+}
+.location_icon {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+
+.payment_summary {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+.payment_summary h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #102D47;
+    margin-bottom: 16px;
+}
+.detail_pair {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+.detail_pair span {
+    color: #64748B;
+}
+.detail_pair strong {
+    color: #102D47;
+    font-weight: 600;
+}
+.summary_total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #E2E8F0;
+    padding-top: 16px;
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #102D47;
+}
+.booking_actions {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-top: 24px;
+}
+.booking_actions h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+.booking_actions button {
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    border: 1px solid #D8E1ED;
+    border-radius: 8px;
+    /* background-color: #FFFFFF; */
+    /* color: #102D47; */
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.download_receipt {
+    background-color: #1670E8;
+    color: #FFFFFF;
+    border-color: #1670E8;
+}
+.contact_provider {
+    background-color: #FFFFFF;
+    color: #1670E8;
+    border-color: #1670E8;
+}
+.cancel_booking {
+    background-color: #FFF1F1;
+    color: #DC2626;
+    border-color: #FECACA;
+}
+
+
+
+.help_section {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-top: 24px;
+}
+.help_section h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #102D47;
+    margin-bottom: 8px;
+}
+.help_section p {
+    font-size: 14px;
+    color: #64748B;
+    margin-bottom: 12px;
+}
+.help_section a {
+    color: #1670E8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+.help_section a:hover {
+    text-decoration: underline;
+}
+
+
+/* ++++ Footer Sections ++++ */
+/* FOOTER */
+.footer {
+  gap: 20px;
+  background:#17283a;
+  color: #fff;
+  padding: 36px 5.4% 55px;
+  display: grid;
+  position: relative;
+  min-height: 150px;
+  box-sizing: border-box;
+}
+
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Why choose us */
+
+.why h2{
+  padding-bottom: 30px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.feature {
+  text-align: center;
+  
+}
+
+
+.feature h3 {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: #65768a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.brand p {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 28px;
+  padding-top: 10px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 17px;
+}
+
+.links a:hover {
+  color: #36b5ff;
+}
+
+.copyright {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+        .header {
+        flex-wrap: wrap;
+        padding: 12px 16px;
+        gap: 12px;
+    }
+    .header h1 {
+        order: 1;
+    }
+    .head_btn {
+        order: 2;
+    }
+    .search-form {
+        order: 3;
+        width: 100%;
+    }
+
+
+    .details_grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+    .order_info {
+    grid-template-columns: repeat(2, 1fr);
+    }
+
+        .timeline {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .timeline_item {
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+        gap: 12px;
+    }
+    .timeline::before {
+        top: 16px;
+        bottom: 16px;
+        left: 15px;
+        right: auto;
+        width: 2px;
+        height: auto;
+    }
+
+    .product_content {
+        flex-direction: column;
+    }
+    .product_image {
+        align-self: center;
+        max-width: 240px;
+        width: 100%;
+    }
+
+    .details_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule_details {
+        grid-template-columns: 1fr;
+    }
+    
+    .features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+}
+
+.feature {
+    min-width: 0;
+}
+}
+
+/* ==========================================
+   RENTOPEDIA ORDER DETAILS
+   BLACK & WHITE LUXURY THEME
+   ========================================== */
+
+/* Main background and text */
+body {
+    background-color: #F5F5F5;
+    color: #111111;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E5E5E5;
+    box-shadow: none;
+}
+
+.header h1 a {
+    color: #000000;
+}
+
+/* Search bar */
+.search-form {
+    background-color: #FFFFFF;
+    border: 1px solid #DCDCDC;
+}
+
+.search-form input {
+    color: #111111;
+}
+
+.search-form button {
+    background-color: #000000;
+}
+
+.search-form button:hover {
+    background-color: #333333;
+}
+
+/* Header icons */
+.wishlist,
+.cart,
+.profile {
+    background-color: transparent;
+}
+
+.wishlist:hover,
+.cart:hover,
+.profile:hover {
+    background-color: #F1F1F1;
+}
+
+/* ================= PAGE HEADING ================= */
+
+.page_heading p:first-child {
+    color: #777777;
+}
+
+.page_heading h1 {
+    color: #000000;
+}
+
+.page_heading p:last-child {
+    color: #777777;
+}
+
+/* ================= ORDER INFORMATION ================= */
+
+.order_info {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+}
+
+.order_info p {
+    color: #777777;
+}
+
+.order_info h2,
+.order_info strong {
+    color: #111111;
+}
+
+/* ================= BOOKING PROGRESS ================= */
+
+.booking_progress {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+}
+
+.booking_progress h2 {
+    color: #000000;
+}
+
+/* Timeline circles */
+.timeline_item span {
+    background-color: #F0F0F0;
+    color: #000000;
+}
+
+/* Completed timeline circles */
+.timeline_item span.completed {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+/* Timeline text */
+.timeline_item h3 {
+    color: #111111;
+}
+
+.timeline_item p {
+    color: #777777;
+}
+
+/* Timeline connecting line */
+.timeline::before {
+    background-color: #D9D9D9;
+}
+
+/* ================= PRODUCT DETAILS ================= */
+
+.product_card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+}
+
+.product_card h2 {
+    color: #000000;
+}
+
+/* Product image background */
+.product_image {
+    background-color: #F5F5F5;
+}
+
+/* Product category */
+.product_info p:first-child {
+    color: #333333;
+    background-color: #F0F0F0;
+}
+
+/* Product title */
+.product_info h3 {
+    color: #000000;
+}
+
+/* Product description */
+.product_info p {
+    color: #777777;
+}
+
+/* Rental price */
+.product_info .rental_price {
+    color: #000000;
+}
+
+/* ================= RENTAL SCHEDULE ================= */
+
+.rental_schedule {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+}
+
+.rental_schedule h2 {
+    color: #000000;
+}
+
+/* Pickup and return cards */
+.pickup_details,
+.return_details {
+    background-color: #F5F5F5;
+}
+
+/* Pickup and return headings */
+.pickup_details h3,
+.return_details h3 {
+    color: #111111;
+}
+
+/* Pickup and return information */
+.pickup_details p,
+.return_details p {
+    color: #777777;
+}
+
+/* ================= PICKUP INFORMATION ================= */
+
+.pickup_info {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+}
+
+.pickup_info h2,
+.pickup_info h3 {
+    color: #000000;
+}
+
+.pickup_info p {
+    color: #777777;
+}
+
+/* Location icon */
+.location_icon {
+    filter: grayscale(100%);
+}
+
+/* ================= PAYMENT SUMMARY ================= */
+
+.payment_summary {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+}
+
+.payment_summary h2 {
+    color: #000000;
+}
+
+/* Payment detail rows */
+.detail_pair span {
+    color: #777777;
+}
+
+.detail_pair strong {
+    color: #111111;
+}
+
+/* Total amount */
+.summary_total {
+    border-top: 1px solid #E5E5E5;
+    color: #000000;
+}
+
+.summary_total span,
+.summary_total strong {
+    color: #000000;
+}
+
+/* ================= BOOKING ACTIONS ================= */
+
+.booking_actions {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+}
+
+.booking_actions h2 {
+    color: #000000;
+}
+
+.booking_actions button {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Download receipt - black primary button */
+.download_receipt {
+    background-color: #000000;
+    color: #FFFFFF;
+    border: 1px solid #000000;
+}
+
+.download_receipt:hover {
+    background-color: #333333;
+}
+
+/* Contact provider - white outline button */
+.contact_provider {
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 1px solid #000000;
+}
+
+.contact_provider:hover {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+/* Cancel booking - neutral outline */
+.cancel_booking {
+    background-color: #FFFFFF;
+    color: #333333;
+    border: 1px solid #D5D5D5;
+}
+
+.cancel_booking:hover {
+    background-color: #F1F1F1;
+    color: #000000;
+}
+
+/* ================= HELP SECTION ================= */
+
+.help_section {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+}
+
+.help_section h3 {
+    color: #000000;
+}
+
+.help_section p {
+    color: #777777;
+}
+
+.help_section a {
+    color: #000000;
+}
+
+.help_section a:hover {
+    color: #555555;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+/* Footer brand */
+.brand-title h1 {
+    color: #FFFFFF;
+}
+
+.brand p {
+    color: #AAAAAA;
+}
+
+/* Why choose us */
+.why h2 {
+    color: #FFFFFF;
+}
+
+.feature h3 {
+    color: #FFFFFF;
+}
+
+.feature p {
+    color: #AAAAAA;
+}
+
+/* Footer links */
+.links a {
+    color: #FFFFFF;
+}
+
+.links a:hover {
+    color: #CCCCCC;
+}
+
+/* Copyright */
+.copyright {
+    color: #AAAAAA;
+}
+
+/* ================= TRANSITIONS ================= */
+
+button,
+a {
+    transition: all 0.3s ease;
+}
+/* ---------- Header ---------- */
+/* Rentopedia – header (black & white theme) */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --soft: #f2f2f2;
+    --line: #dcdcdc;
+    --mute: #666;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Page basics (skip if your project already has these) */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font); background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+svg { display: block; }
+.icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.wrap { width: min(1280px, 100% - 48px); margin-inline: auto; }
+
+/* Header */
+.site-top { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+.header { display: flex; align-items: center; gap: 32px; padding: 14px 0; }
+.logo { font-size: 30px; font-weight: 800; letter-spacing: -0.05em; }
+
+.search-form {
+    flex: 1; max-width: 620px; height: 46px;
+    display: flex; align-items: center; gap: 8px;
+    padding: 4px; margin-inline: auto;
+    background: var(--soft); border: 1px solid transparent; border-radius: 999px;
+    transition: border-color .2s, background .2s;
+}
+.search-form:focus-within { background: var(--paper); border-color: var(--ink); }
+.search-form input { flex: 1; min-width: 0; padding: 0 16px; border: 0; outline: 0; background: transparent; font: inherit; font-size: 14px; color: var(--ink); }
+.search-form input::placeholder { color: var(--mute); }
+.search-btn { width: 38px; height: 38px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--ink); color: var(--paper); cursor: pointer; transition: transform .2s; }
+.search-btn:hover { transform: scale(1.06); }
+.search-btn .icon { width: 18px; height: 18px; }
+
+.head-btn { display: flex; gap: 6px; }
+.head-btn a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; transition: background .2s, color .2s; }
+.head-btn a:hover { background: var(--ink); color: var(--paper); }
+
+@media (max-width: 640px) {
+    .wrap { width: calc(100% - 32px); }
+    .header { flex-wrap: wrap; gap: 12px; }
+    .search-form { order: 3; flex-basis: 100%; max-width: none; }
+    .head-btn { margin-left: auto; }
+}
+/* Rentopedia footer – black & white theme.
+   Self-contained: includes the variables and .wrap/.logo it depends on. */
+
+:root {
+    --ink: #000;
+    --paper: #fff;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+footer *, footer *::before, footer *::after { box-sizing: border-box; }
+
+/* shared container (same as the rest of the site) */
+.wrap { width: min(1280px, 100% - 48px); margin-inline: auto; }
+.logo { font-size: 30px; font-weight: 800; letter-spacing: -0.05em; text-decoration: none; color: inherit; }
+
+footer {
+    margin-top: 88px;
+    padding: 64px 0 28px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font);
+}
+.fgrid { display: grid; grid-template-columns: 1fr 1fr 1.2fr 1fr 1fr; gap: 32px; align-items: start; }
+.fgrid h4 { font-size: 16px; font-weight: 700; margin: 0 0 16px; }
+.fgrid ul { list-style: none; margin: 0; padding: 0; }
+.fgrid li { font-size: 14px; color: #aaa; margin-bottom: 10px; }
+.fgrid .logo { font-size: 32px; justify-self: center; align-self: center; }
+.copy {
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 12px;
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid #333; font-size: 13px; color: #888;
+}
+
+@media (max-width: 960px) {
+    .fgrid { grid-template-columns: 1fr 1fr; }
+    .fgrid .logo { grid-column: 1 / -1; order: -1; justify-self: start; }
+}
+@media (max-width: 640px) {
+    .wrap { width: calc(100% - 32px); }
+    .copy { flex-direction: column; }
+}
