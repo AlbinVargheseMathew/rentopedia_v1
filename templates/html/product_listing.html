@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Listings | Rentopedia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Archivo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../static/css/product_listing.css" />
+  </head>
+  <body>
+      <!-- HEADER -->
+
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/><circle cx="18" cy="20" r="2"/><circle cx="8" cy="20" r="2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+</svg>
+<div class="site-top">
+    <div class="wrap">
+        <header class="header">
+            <a href="#" class="logo">Rentopedia</a>
+
+            <form class="search-form" id="searchForm" role="search">
+                <input type="search" name="search" placeholder="Search for items to rent" aria-label="Search for items">
+                <button type="submit" class="search-btn" aria-label="Search">
+                    <svg class="icon"><use href="#i-search"/></svg>
+                </button>
+            </form>
+
+            <div class="head-btn">
+                <a href="wish_list.html" aria-label="Wishlist"><svg class="icon"><use href="#i-heart"/></svg></a>
+                <a href="cartpage.html" aria-label="Cart"><svg class="icon"><use href="#i-cart"/></svg></a>
+                <a href="user__profile.html" aria-label="Profile"><svg class="icon"><use href="#i-user"/></svg></a>
+            </div>
+        </header>
+    </div>
+</div>
+
+    <main class="wrap page">
+      <!-- ===== Page title ===== -->
+      
+
+      <div class="product_page_layout">
+        <!-- ===== Sidebar ===== -->
+        <button type="button" class="filters_toggle" id="filtersToggle" aria-expanded="false">
+          Filters
+        </button>
+
+        <aside class="category_sidebar" id="sidebar">
+          <div class="sidebar_head">
+            <h3>Refine</h3>
+            <button type="button" class="link_btn" id="clearAll">Clear all</button>
+          </div>
+
+          <label class="sidebar_search">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m21 21-4.34-4.34" />
+              <circle cx="11" cy="11" r="8" />
+            </svg>
+            <input type="search" id="sidebarSearch" placeholder="Search listings" />
+          </label>
+
+          <div class="filter_block">
+            <h4>Sort by</h4>
+            <select id="sortSelect" class="sort_select">
+              <option value="recommended">Recommended</option>
+              <option value="name-asc">Name: A to Z</option>
+              <option value="name-desc">Name: Z to A</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+            </select>
+          </div>
+
+          <div class="filter_block">
+            <h4>Category</h4>
+            <div class="cat_group">
+              <button type="button" class="cat_toggle" aria-expanded="false">
+                <span>Electronics</span><em>2</em>
+                <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="sub_list" hidden>
+                <label class="check_row"><input type="checkbox" name="category" value="Electronics" /><span>All Electronics</span></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Televisions" data-parent="Electronics" /><span>Televisions</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Phones" data-parent="Electronics" /><span>Phones</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Cameras" data-parent="Electronics" /><span>Cameras</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Laptops" data-parent="Electronics" /><span>Laptops</span><em></em></label>
+              </div>
+            </div>
+            <div class="cat_group">
+              <button type="button" class="cat_toggle" aria-expanded="false">
+                <span>Furniture</span><em>2</em>
+                <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="sub_list" hidden>
+                <label class="check_row"><input type="checkbox" name="category" value="Furniture" /><span>All Furniture</span></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Sofas" data-parent="Furniture" /><span>Sofas</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Chairs" data-parent="Furniture" /><span>Chairs</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Tables" data-parent="Furniture" /><span>Tables</span><em></em></label>
+              </div>
+            </div>
+            <div class="cat_group">
+              <button type="button" class="cat_toggle" aria-expanded="false">
+                <span>Vehicles</span><em>2</em>
+                <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="sub_list" hidden>
+                <label class="check_row"><input type="checkbox" name="category" value="Vehicles" /><span>All Vehicles</span></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Cars" data-parent="Vehicles" /><span>Cars</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Bikes" data-parent="Vehicles" /><span>Bikes</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Cycles" data-parent="Vehicles" /><span>Cycles</span><em></em></label>
+              </div>
+            </div>
+            <div class="cat_group">
+              <button type="button" class="cat_toggle" aria-expanded="false">
+                <span>Fashion</span><em>1</em>
+                <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="sub_list" hidden>
+                <label class="check_row"><input type="checkbox" name="category" value="Properties" /><span>All Fashion</span></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Apartments" data-parent="Properties" /><span>Dress</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Houses" data-parent="Properties" /><span>wedding Dress</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Villas" data-parent="Properties" /><span>suit</span><em></em></label>
+              </div>
+            </div>
+            <div class="cat_group">
+              <button type="button" class="cat_toggle" aria-expanded="false">
+                <span>Tools</span><em>1</em>
+                <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="sub_list" hidden>
+                <label class="check_row"><input type="checkbox" name="category" value="Tools" /><span>All Tools</span></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Power Tools" data-parent="Tools" /><span>Power Tools</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Hand Tools" data-parent="Tools" /><span>Hand Tools</span><em></em></label>
+                <label class="check_row"><input type="checkbox" name="subcategory" value="Machines" data-parent="Tools" /><span>Machines</span><em></em></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter_block">
+            <h4>Rental period</h4>
+            <label class="check_row"><input type="checkbox" name="period" value="day" /><span>Per day</span><em>5</em></label>
+            <label class="check_row"><input type="checkbox" name="period" value="week" /><span>Per week</span><em>2</em></label>
+            <label class="check_row"><input type="checkbox" name="period" value="month" /><span>Per month</span><em>1</em></label>
+          </div>
+
+          <div class="filter_block">
+            <h4>Availability</h4>
+            <label class="switch_row">
+              <span>Available only</span>
+              <input type="checkbox" id="availableOnly" class="switch" />
+            </label>
+          </div>
+
+          <div class="sidebar_actions">
+            <button type="button" class="btn_solid" id="applyFilters">Apply filters</button>
+            <button type="button" class="btn_outline" id="resetFilters">Reset</button>
+          </div>
+        </aside>
+
+        <!-- ===== Listings ===== -->
+        <section class="product_listings">
+          <div class="active_bar">
+            <div class="chips" id="chips" aria-live="polite"></div>
+          </div>
+
+          <div class="result_bar">
+            <p id="resultText">Showing 8 of 8</p>
+            <div class="view_toggle" role="group" aria-label="Grid size">
+              <button type="button" class="view_btn active" data-cols="3" aria-label="3 columns">
+                <svg width="16" height="14" viewBox="0 0 16 14" fill="currentColor"><rect x="0" width="4" height="14"/><rect x="6" width="4" height="14"/><rect x="12" width="4" height="14"/></svg>
+              </button>
+              <button type="button" class="view_btn" data-cols="2" aria-label="2 columns">
+                <svg width="16" height="14" viewBox="0 0 16 14" fill="currentColor"><rect x="0" width="7" height="14"/><rect x="9" width="7" height="14"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="product_grid" id="productGrid">
+            <article class="product_card" data-name="Featherlite Amaze Project Arm Chair" data-subcategory="Chairs" data-category="Furniture"
+              data-period="week" data-daily="71" data-available="true"
+              data-keywords="chair office furniture ergonomic">
+              <div class="card_media">
+                <img src="../../static/images/product_listings/office-chair.jpg" alt="Featherlite office chair" />
+                <span class="badge">Available</span>
+                <button type="button" class="card_wish" aria-label="Add to wishlist" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                </button>
+              </div>
+              <p class="product_category">Furniture</p>
+              <h3>Featherlite Amaze Project Arm Chair</h3>
+              <div class="card_foot">
+                <p class="product_price">₹500</p>
+                <span class="product_period">per week</span>
+              </div>
+              <a href="product_details.html" class="view_details_button">View Details</a>
+            </article>
+
+            <article class="product_card" data-name="Helios Emily Fabric 3+1 Seater Sofa Set" data-subcategory="Sofas" data-category="Furniture"
+              data-period="week" data-daily="143" data-available="true"
+              data-keywords="sofa couch furniture seating">
+              <div class="card_media">
+                <img src="../../static/images/product_listings/sofa.jpg" alt="Beige fabric sofa set" />
+                <span class="badge">Available</span>
+                <button type="button" class="card_wish" aria-label="Add to wishlist" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                </button>
+              </div>
+              <p class="product_category">Furniture</p>
+              <h3>Helios Emily Fabric 3+1 Seater Sofa Set</h3>
+              <div class="card_foot">
+                <p class="product_price">₹1,000</p>
+                <span class="product_period">per week</span>
+              </div>
+              <a href="product_details.html" class="view_details_button">View Details</a>
+            </article>
+
+            <article class="product_card" data-name="1BHK Room for Rent" data-subcategory="Apartments" data-category="Properties"
+              data-period="month" data-daily="300" data-available="true"
+              data-keywords="room apartment house accommodation">
+              <div class="card_media">
+                <img src="../../static/images/product_listings/room.jpg" alt="Room available for rent" />
+                <span class="badge">Available</span>
+                <button type="button" class="card_wish" aria-label="Add to wishlist" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                </button>
+              </div>
+              <p class="product_category">Properties</p>
+              <h3>1BHK Room for Rent</h3>
+              <div class="card_foot">
+                <p class="product_price">₹9,000</p>
+                <span class="product_period">per month</span>
+              </div>
+              <a href="product_details.html" class="view_details_button">View Details</a>
+            </article>
+
+            <article class="product_card" data-name="BOSCH GSB 500 RE Drill Machine" data-subcategory="Power Tools" data-category="Tools"
+              data-period="day" data-daily="500" data-available="false"
+              data-keywords="drill machine tools bosch power tool">
+              <div class="card_media">
+                <img src="../../static/images/product_listings/drill-machine.jpg" alt="BOSCH drill machine" />
+                <span class="badge unavailable">Unavailable</span>
+                <button type="button" class="card_wish" aria-label="Add to wishlist" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                </button>
+              </div>
+              <p class="product_category">Tools</p>
+              <h3>BOSCH GSB 500 RE Drill Machine</h3>
+              <div class="card_foot">
+                <p class="product_price">₹500</p>
+                <span class="product_period">per day</span>
+              </div>
+              <a href="product_details.html" class="view_details_button">View Details</a>
+            </article>
+
+            <article class="product_card" data-name="iPhone 18 Pro - Burgundy" data-subcategory="Phones" data-category="Electronics"
+              data-period="day" data-daily="2500" data-available="true"
+              data-keywords="iphone apple mobile phone smartphone">
+              <div class="card_media">
+                <img src="../../static/images/product_listings/iphone.jpg" alt="Burgundy iPhone" />
+                <span class="badge">Available</span>
+                <button type="button" class="card_wish" aria-label="Add to wishlist" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                </button>
+              </div>
+              <p class="product_category">Electronics</p>
+              <h3>iPhone 18 Pro - Burgundy</h3>
+              <div class="card_foot">
+                <p class="product_price">₹2,500</p>
+                <span class="product_period">per day</span>
+              </div>
+              <a href="product_details.html" class="view_details_button">View Details</a>
+            </article>
+
+            <article class="product_card" data-name="Apple MacBook Air 15-inch" data-subcategory="Laptops" data-category="Electronics"
+              data-period="day" data-daily="2000" data-available="true"
+              data-keywords="macbook laptop apple computer notebook">
+              <div class="card_media">
+                <img src="../../static/images/product_listings/macbook.jpg" alt="Apple MacBook Air laptop" />
+                <span class="badge">Available</span>
+                <button type="button" class="card_wish" aria-label="Add to wishlist" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                </button>
+              </div>
+              <p class="product_category">Electronics</p>
+              <h3>Apple MacBook Air 15-inch</h3>
+              <div class="card_foot">
+                <p class="product_price">₹2,000</p>
+                <span class="product_period">per day</span>
+              </div>
+              <a href="product_details.html" class="view_details_button">View Details</a>
+            </article>
+
+            <article class="product_card" data-name="Suzuki Access 125" data-subcategory="Bikes" data-category="Vehicles"
+              data-period="day" data-daily="350" data-available="true"
+              data-keywords="scooter suzuki bike two wheeler vehicle">
+              <div class="card_media">
+                <img src="../../static/images/product_listings/scooter.png" alt="Suzuki Access 125 scooter" />
+                <span class="badge">Available</span>
+                <button type="button" class="card_wish" aria-label="Add to wishlist" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                </button>
+              </div>
+              <p class="product_category">Vehicles</p>
+              <h3>Suzuki Access 125</h3>
+              <div class="card_foot">
+                <p class="product_price">₹350</p>
+                <span class="product_period">per day</span>
+              </div>
+              <a href="product_details.html" class="view_details_button">View Details</a>
+            </article>
+
+            <article class="product_card" data-name="Toyota Innova Crysta" data-subcategory="Cars" data-category="Vehicles"
+              data-period="day" data-daily="2000" data-available="true"
+              data-keywords="car toyota vehicle suv innova crysta">
+              <div class="card_media">
+                <img src="../../static/images/product_listings/car.jpg" alt="Toyota Innova Crysta" />
+                <span class="badge">Available</span>
+                <button type="button" class="card_wish" aria-label="Add to wishlist" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                </button>
+              </div>
+              <p class="product_category">Vehicles</p>
+              <h3>Toyota Innova Crysta</h3>
+              <div class="card_foot">
+                <p class="product_price">₹2,000</p>
+                <span class="product_period">per day</span>
+              </div>
+              <a href="product_details.html" class="view_details_button">View Details</a>
+            </article>
+          </div>
+
+          <p id="no_products_message" hidden>
+            No items match your filters. Try removing a filter or searching for something else.
+          </p>
+
+          <nav class="pagination" id="pagination" aria-label="Pagination"></nav>
+        </section>
+      </div>
+    </main>
+
+    <!-- ===== Footer (same as landing page) ===== -->
+       <footer>
+        <div class="wrap">
+            <div class="fgrid">
+                <div>
+                    <h4>Service</h4>
+                    <ul>
+                        <li>Terms of service</li>
+                        <li> Privacy Policy</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <ul>
+                        <li>Enter Email Address</li>
+                        <li>Sign Up</li>
+                    </ul>
+                </div>
+                <a class="logo" href="#">Rentopedia</a>
+                <div>
+                    <h4>Connect</h4>
+                    <ul>
+                        <li>Instagram</li>
+                        <li>Facebook</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>12 B Street, Esten Alberta</li>
+                        <li>Global@Modulive.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copy"><span>© Copyright 2024, Modulive All Rights Reserved.</span></div>
+        </div>
+    </footer>
+
+    <script src="../../static/js/product_listing.js"></script>
+  </body>
+</html>
