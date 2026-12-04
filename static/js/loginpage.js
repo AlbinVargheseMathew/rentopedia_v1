@@ -1,5 +1,8 @@
+
 const password = document.getElementById("password");
 const showPassword = document.getElementById("showPassword");
+
+// Show / Hide Password
 
 showPassword.addEventListener("click", function () {
     if (password.type === "password") {
@@ -24,17 +27,10 @@ loginForm.addEventListener("submit", function (event) {
 
     if (!email || !passwordValue) {
         message.textContent = "Please fill in all fields.";
+        message.style.color = "red";
         return;
     }
 
     message.style.color = "green";
     message.textContent = "Login form submitted successfully!";
 });
-
-// Forgot Password
-
-document.getElementById("forgotPassword")
-    .addEventListener("click", function (event) {
-        event.preventDefault();
-        alert("Please contact support to reset your password.");
-    });
